@@ -1,0 +1,200 @@
+{"text": "Let's clear the local cache on the monitor.", "label": "other", "fine_intent": "unknown"}
+{"text": "please sink my phone calendar with the monitor", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you turn off the cloud connection for the indoor sensor?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "show me the battery level from five minutes ago", "label": "other", "fine_intent": "unknown"}
+{"text": "Draw a graph of yesterday's humidity readings..", "label": "other", "fine_intent": "unknown"}
+{"text": "Let the monitor wait one second less before measuring again, please.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Make the indoor sensor sample at a slower pace, please.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Stop saving the measurements to my cloud account.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Let's increase the target humidity by five percent.", "label": "other", "fine_intent": "unknown"}
+{"text": "Resume cloud uploads from the monitor.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let's let the hygrometer wait one second more before measuring again.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "can you show me last sensor reading from yesterday", "label": "other", "fine_intent": "unknown"}
+{"text": "Show me the room temperature from yesterday., please.", "label": "other", "fine_intent": "unknown"}
+{"text": "Please turn cloud sharing off for the humidity sensor.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Let's Show me the humidity level from yesterday..", "label": "other", "fine_intent": "unknown"}
+{"text": "stop recording audio on monitor please", "label": "other", "fine_intent": "unknown"}
+{"text": "please when did the humidity sensor last connect to the cloud", "label": "other", "fine_intent": "unknown"}
+{"text": "Make the humidity sensor sample at a faster pace, please.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "can you when did the indoor sensor last connect to the cloud", "label": "other", "fine_intent": "unknown"}
+{"text": "Stop saving the new readings to my cloud account, please.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "let's make the humidity sensor sample at faster pace", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Turn off screen auto-dimming on the indoor sensor.", "label": "other", "fine_intent": "unknown"}
+{"text": "make the humidity sensor sample at a slower pace please", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "pause cloud uploads for now", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "could you turn off screen autodimming on monitor", "label": "other", "fine_intent": "unknown"}
+{"text": "Start backing up temperature and humidity readings online.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you turn cloud sharing back on for the hygrometer?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please turn off screen auto-dimming on the humidity sensor.", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you stop saving the sensor readings to cloud storage?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Resume cloud uploads from the hygrometer.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "When did the humidity sensor last connect to cloud storage.", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you resume sharing measurements online?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Could you publish new readings to cloud storage?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Could you publish sensor readings to my cloud account?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "could you turn off screen autodimming on the humidity sensor", "label": "other", "fine_intent": "unknown"}
+{"text": "please turn off cloud connection for monitor", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "please let the hygrometer wait one second more before measuring again", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "let's resume sharing measurements online", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "when did monitor last connect to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's when did the humidity sensor last connect to the cloud.", "label": "other", "fine_intent": "unknown"}
+{"text": "stop saving the readings to cloud storage", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Let's make the indoor sensor sample at a slower pace.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Please Show me the room temperature from yesterday..", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you give me one second to check the humidity sensor screen?", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you clear the local cache on the hygrometer?", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you turn on audible alerts for the hygrometer?", "label": "other", "fine_intent": "unknown"}
+{"text": "send sensor readings online again", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Could you take one second off the wait before each measurement?", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "can you when did the humidity sensor last connect to cloud storage", "label": "other", "fine_intent": "unknown"}
+{"text": "can you publish temperature and humidity readings to the cloud", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let's Draw a graph of yesterday's humidity readings..", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you Switch the temperature display to Fahrenheit.?", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you publish readings to cloud storage?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "could you make the indoor sensor sample at faster pace", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Let the hygrometer wait one second more before measuring again, please.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "start backing up new readings online", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Increase the delay between sensor readings by a second.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Upload a screenshot of the chart to cloud storage, please.", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you send temperature and humidity readings online again?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "when did the indoor sensor last connect to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "can you sync my phone calendar with the monitor", "label": "other", "fine_intent": "unknown"}
+{"text": "can you show me battery level from this morning", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you Show me the temperature from yesterday.?", "label": "other", "fine_intent": "unknown"}
+{"text": "Add a second to the current sampling interval.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Stop saving the temperature and humidity readings to my cloud account.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "please turn cloud sharing back on for monitor", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "can you turn off screen autodimming on the hygrometer", "label": "other", "fine_intent": "unknown"}
+{"text": "can you let the monitor wait one second more before measuring again", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "could you show me the room temperature from yesterday", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you stop saving the temperature and humidity readings to cloud storage?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Let's publish readings to my cloud account.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "please when did the hygrometer last connect to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you turn on audible alerts for the humidity sensor?", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you turn off the cloud connection for the hygrometer?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "When did the indoor sensor last connect to cloud storage.", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you stop recording audio on the indoor sensor?", "label": "other", "fine_intent": "unknown"}
+{"text": "let's turn on audible alerts for humidity sensor", "label": "other", "fine_intent": "unknown"}
+{"text": "Shorten the pause between temperature readings by one second, please.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Could you stop saving the sensor readings to my cloud account?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Stop saving the temperature and humidity readings to the cloud, please.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Stop saving the measurements to cloud storage.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "clear local cache on hygrometer please", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you Turn off the kitchen lights, please.?", "label": "other", "fine_intent": "unknown"}
+{"text": "can you reduce the delay between sensor readings by a second", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "can you when did the monitor last connect to cloud storage", "label": "other", "fine_intent": "unknown"}
+{"text": "Switch the temperature display to Fahrenheit..", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you Show me the battery level from five minutes ago.?", "label": "other", "fine_intent": "unknown"}
+{"text": "let's show me the humidity level from an hour ago", "label": "other", "fine_intent": "unknown"}
+{"text": "can you send sensor measurements online again", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "could you let the indoor sensor wait one second more before measuring again", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "can you turn off screen autodimming on the indoor sensor", "label": "other", "fine_intent": "unknown"}
+{"text": "Stop recording audio on the humidity sensor, please.", "label": "other", "fine_intent": "unknown"}
+{"text": "Show me the last sensor reading from five minutes ago..", "label": "other", "fine_intent": "unknown"}
+{"text": "show me the battery level from an hour ago please", "label": "other", "fine_intent": "unknown"}
+{"text": "Show me the room temperature from an hour ago., please.", "label": "other", "fine_intent": "unknown"}
+{"text": "Please turn cloud sharing off for the hygrometer.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "can you when did humidity sensor last connect to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "Please Show me the last sensor reading from an hour ago..", "label": "other", "fine_intent": "unknown"}
+{"text": "can you reduce how often the hygrometer takes a measurement by one step", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Could you decrease the target room temperature by one degree?", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's when did the hygrometer last connect to cloud storage.", "label": "other", "fine_intent": "unknown"}
+{"text": "Stop recording audio on the humidity sensor.", "label": "other", "fine_intent": "unknown"}
+{"text": "let's switch the cloud connection on for the indoor sensor", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please clear the local cache on the hygrometer.", "label": "other", "fine_intent": "unknown"}
+{"text": "please publish measurements to cloud storage", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let's Show me the last sensor reading from this morning..", "label": "other", "fine_intent": "unknown"}
+{"text": "give me one second to check hygrometer screen", "label": "other", "fine_intent": "unknown"}
+{"text": "show me the humidity level from yesterday", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's Add milk and coffee to my shopping list..", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you sync my phone calendar with the humidity sensor?", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you stop recording audio on the monitor?", "label": "other", "fine_intent": "unknown"}
+{"text": "switch the cloud connection on for the humidity sensor please", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Turn off the cloud connection for the hygrometer.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "can you show me humidity level from this morning", "label": "other", "fine_intent": "unknown"}
+{"text": "let's show me the temperature from this morning", "label": "other", "fine_intent": "unknown"}
+{"text": "When did the hygrometer last connect to the cloud, please.", "label": "other", "fine_intent": "unknown"}
+{"text": "could you let the humidity sensor wait one second more before measuring again", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "could you when did the high grometer last connect to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's increase the delay between sensor readings by a second.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Enable dark mode on the monitor screen, please.", "label": "other", "fine_intent": "unknown"}
+{"text": "Send sensor readings online again, please.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you start backing up sensor readings online?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "please stop saving the temperature and humidity readings to cloud storage", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Can you make the monitor sample at a faster pace?", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Sync my phone calendar with the hygrometer.", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's stop saving the sensor readings to my cloud account.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "could you upload a screenshot of the chart to my cloud account", "label": "other", "fine_intent": "unknown"}
+{"text": "Reduce how often the hygrometer takes a measurement by one step.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "show me the last sensor reading from an hour ago please", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's stop saving the readings to cloud storage.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Please when did the indoor sensor last connect to cloud storage.", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's turn cloud sharing back on for the humidity sensor.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please resume sharing measurements online.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please start backing up temperature and humidity readings online.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let's enable online storage for the monitor.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you stop saving the new readings to my cloud account?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Can you switch the cloud connection on for the hygrometer?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you let the indoor sensor wait one second more before measuring again?", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "turn off screen autodimming on the hygrometer", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you send new readings online again?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please make the indoor sensor sample at a faster pace.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Show me the battery level from an hour ago..", "label": "other", "fine_intent": "unknown"}
+{"text": "could you enable dark mode on the high grometer screen", "label": "other", "fine_intent": "unknown"}
+{"text": "could you stop saving the new readings to cloud storage", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Can you increase the alert volume by one level?", "label": "other", "fine_intent": "unknown"}
+{"text": "please sync my phone calendar with the high grometer", "label": "other", "fine_intent": "unknown"}
+{"text": "could you let monitor wait one second less before measuring again", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Publish sensor readings to cloud storage.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you enable online storage for the indoor sensor?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "make the monitor sample at a slower pace", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Can you turn cloud sharing off for the monitor?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "decrease the display contrast by one step", "label": "other", "fine_intent": "unknown"}
+{"text": "stop recording audio on the high grometer please", "label": "other", "fine_intent": "unknown"}
+{"text": "Increase how often the humidity sensor takes readings by one step, please.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Please Show me the battery level from an hour ago..", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's when did the humidity sensor last connect to cloud storage.", "label": "other", "fine_intent": "unknown"}
+{"text": "let's stop recording audio on monitor", "label": "other", "fine_intent": "unknown"}
+{"text": "please start backing up sensor measurements online", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Show me the battery level from yesterday., please.", "label": "other", "fine_intent": "unknown"}
+{"text": "could you show me the last sensor reading from five minutes ago", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's stop recording audio on the hygrometer.", "label": "other", "fine_intent": "unknown"}
+{"text": "Take one second off the wait before each measurement.", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Could you clear the local cache on the hygrometer?", "label": "other", "fine_intent": "unknown"}
+{"text": "show me the last sensor reading from this morning", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you when did the humidity sensor last connect to my cloud account?", "label": "other", "fine_intent": "unknown"}
+{"text": "Turn off screen auto-dimming on the humidity sensor.", "label": "other", "fine_intent": "unknown"}
+{"text": "stop saving the sensor measurements to the cloud", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Publish new readings to the cloud.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "could you show me last sensor reading from yesterday", "label": "other", "fine_intent": "unknown"}
+{"text": "When did the monitor last connect to the cloud.", "label": "other", "fine_intent": "unknown"}
+{"text": "Can you reduce how often the humidity sensor takes a measurement by one step?", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Could you enable dark mode on the humidity sensor screen?", "label": "other", "fine_intent": "unknown"}
+{"text": "Stop saving the new readings to cloud storage, please.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Could you stop saving the measurements to my cloud account?", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Leave one extra second between measurements.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Let's let the humidity sensor wait one second more before measuring again.", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "Could you Show me the humidity level from this morning.?", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you enable dark mode on the indoor sensor screen?", "label": "other", "fine_intent": "unknown"}
+{"text": "When did the humidity sensor last connect to cloud storage, please.", "label": "other", "fine_intent": "unknown"}
+{"text": "make the humidity sensor sample at a faster pace", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "let's shorten the pause between temperature readings by one second", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Let's when did the monitor last connect to the cloud.", "label": "other", "fine_intent": "unknown"}
+{"text": "stop saving temperature and humidity readings to my cloud account", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "can you send sensor readings online again", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Please clear the local cache on the humidity sensor.", "label": "other", "fine_intent": "unknown"}
+{"text": "Show me the humidity level from this morning., please.", "label": "other", "fine_intent": "unknown"}
+{"text": "turn cloud sharing back on for the humidity sensor", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Can you increase how often the indoor sensor takes readings by one step?", "label": "supported", "fine_intent": "decrease_interval"}
+{"text": "Can you Show me the room temperature from an hour ago.?", "label": "other", "fine_intent": "unknown"}
+{"text": "Stop saving the sensor readings to cloud storage, please.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Can you decrease the target room temperature by one degree?", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's stop saving the new readings to cloud storage.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Publish sensor readings to the cloud.", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let's stop saving the sensor readings to cloud storage.", "label": "supported", "fine_intent": "disable_cloud"}
+{"text": "Could you increase the delay between sensor readings by a second?", "label": "supported", "fine_intent": "increase_interval"}
+{"text": "show me the battery level from this morning please", "label": "other", "fine_intent": "unknown"}
+{"text": "Let's Show me the humidity level from this morning..", "label": "other", "fine_intent": "unknown"}
+{"text": "show me the temperature from this morning", "label": "other", "fine_intent": "unknown"}
+{"text": "Could you start backing up new readings online?", "label": "supported", "fine_intent": "enable_cloud"}
+{"text": "Let the indoor sensor wait one second more before measuring again.", "label": "supported", "fine_intent": "increase_interval"}

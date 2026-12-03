@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "labels": [
+    "other",
+    "supported"
+  ],
+  "train_samples": 800,
+  "test_samples": 200,
+  "train_counts": {
+    "supported": 400,
+    "other": 400
+  },
+  "test_counts": {
+    "other": 100,
+    "supported": 100
+  },
+  "test_fine_intent_counts": {
+    "unknown": 100,
+    "disable_cloud": 29,
+    "decrease_interval": 15,
+    "increase_interval": 21,
+    "enable_cloud": 35
+  },
+  "train_test_overlap": 0
+}

@@ -1,0 +1,206 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[
+    a4paper,
+    top=2.54cm,
+    bottom=2.54cm,
+    left=2.54cm,
+    right=2.54cm
+]{geometry}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+
+\setlist[itemize]{noitemsep, topsep=2pt}
+\setlist[enumerate]{noitemsep, topsep=2pt}
+
+\titleformat{\section}
+    {\large\bfseries}{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+    {\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+
+% Placeholder for values to be filled in by students.
+\newcommand{\blank}[1][1.2cm]{\rule{#1}{0.4pt}}
+
+
+\begin{document}
+
+\begin{tcolorbox}[
+    colback=white,
+    colframe=black,
+    width=\textwidth,
+    arc=3mm,
+    boxrule=1pt
+]
+\begin{center}
+    \Large \textbf{Efficient Computing for Artificial Intelligence}\\[3pt]
+    \large \textbf{Homework 2}\\[5pt]
+    \textbf{\colorbox{yellow!30}{DUE DATE: 7 Jan (h23:59)}}\\[8pt]
+\end{center}
+
+\textbf{Submission Instructions:}\\[3pt]
+
+Each group must send an e-mail to
+\texttt{daniele.jahier@polito.it}, with
+\texttt{valentino.peluso@polito.it} in CC.
+Use the subject
+\textbf{ECAI27 Group\texttt{N}}, replacing \texttt{N} with
+the group ID.\\[3pt]
+
+Attach a single ZIP archive named
+\textbf{HW2\_Group\texttt{N}.zip}, containing:
+\begin{enumerate}
+    \item The code deliverables specified in each exercise.
+    \item The PDF report.
+\end{enumerate}
+
+Late submissions or submissions that do not comply with these
+instructions will be \textbf{automatically discarded}.
+\end{tcolorbox}
+
+\begin{center}
+\Large \textbf{HW2 -- Group\texttt{N}}\\
+\normalsize (Replace \texttt{N} with your group ID)\\[6pt]
+
+\begin{tabular}{lll}
+\textbf{Surname Name} (s\texttt{XXXXXX}) & \textbf{Surname Name} (s\texttt{XXXXXX}) & \textbf{Surname Name} (s\texttt{XXXXXX}) \\
+\end{tabular}
+\end{center}
+
+
+% ==============================================================================
+\section{Gatekeeper Training and Evaluation}
+% ==============================================================================
+
+\begin{table}[h!]
+\scriptsize
+\centering
+\caption{Gatekeeper FP32 baseline performance.}
+\label{tab:gk_fp32}
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+PyTorch Train Accuracy (\%) &  \\
+PyTorch Test Accuracy (\%) &  \\
+ONNX FP32 Test Accuracy (\%) &  \\
+ONNX FP32 Storage Size (MB) &  \\
+ONNX FP32 Median Latency on RPi 4 (ms) &  \\
+ONNX FP32 Peak RAM on RPi 4 (MB) &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Gatekeeper Quantization}
+% ==============================================================================
+
+\subsection{Quantization Comparison}
+
+\begin{table}[h!]
+\scriptsize
+\centering
+\caption{Gatekeeper PTQ comparison.}
+\label{tab:gk_quant}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Variant} & \textbf{Test Acc. (\%)} & \textbf{$\Delta$ vs. FP32 (pp)} & \textbf{Storage (MB)} & \textbf{Latency (ms)} & \textbf{RAM (MB)} \\
+\midrule
+FP32 &  & 0.00 &  &  &  \\
+4-bit weight-only &  &  &  &  &  \\
+Dynamic 8-bit &  &  &  &  &  \\
+Static 8-bit &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent
+\textit{Selected Optimal Scheme:} [answer here]
+
+\medskip
+\noindent
+\textit{Motivate your choice and explain the reasons of the experimental results:} [answer here]
+
+% ==============================================================================
+\section{Intent Classifier Quantization}
+% ==============================================================================
+
+\begin{table}[h!]
+\scriptsize
+\centering
+\caption{Intent classifier quantization comparison on \texttt{gatekeeper\_test\_e2e.jsonl}.}
+\label{tab:clf_quant}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Variant} & \textbf{Acc. (\%)} & \textbf{$\Delta$ vs. FP32 (pp)} & \textbf{Storage (MB)} & \textbf{Latency (ms)} & \textbf{RAM (MB)} \\
+\midrule
+FP32 (\texttt{intent\_classifier.onnx}) &  & 0.00 &  &  &  \\
+Uniform 4-bit weight-only &  &  &  &  &  \\
+Uniform Dynamic 8-bit &  &  &  &  &  \\
+Uniform Static 8-bit &  &  &  &  &  \\
+\texttt{intent\_classifier\_opt.onnx} &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent
+
+\textit{Describe and justify your quantization pipeline design by identifying the size-bottleneck layers, the latency-bottleneck layers, and the bitwidth assigned to each:} [answer here]
+
+% ==============================================================================
+\section{Threshold Exploration for End-to-End Staged Inference}
+% ==============================================================================
+
+\subsection{Threshold Sweep Results}
+Using the Raspberry Pi 4 median latencies $L_{\text{gate}} = \blank\text{ ms}$ (\texttt{gatekeeper\_opt.onnx}) and $L_{\text{clf}} = \blank\text{ ms}$ (\texttt{intent\_classifier\_opt.onnx}), Table~\ref{tab:cascade} reports the end-to-end staged inference metrics across $\tau \in [0.05, 0.95]$.
+
+\begin{table}[h!]
+\centering
+\scriptsize
+\caption{Cascaded pipeline threshold tradeoff analysis on \texttt{gatekeeper\_test\_e2e.jsonl}.}
+\label{tab:cascade}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+\textbf{Threshold $\tau$} & \textbf{$r(\tau)$ (\%)} & \textbf{Supp. Recall (\%)} & \textbf{False Action (\%)} & \textbf{E2E Acc. (\%)} & \textbf{Est. Latency (ms)} \\
+\midrule
+0.05 &  &  &  &  &  \\
+0.15 &  &  &  &  &  \\
+0.25 &  &  &  &  &  \\
+0.40 &  &  &  &  &  \\
+0.50 &  &  &  &  &  \\
+0.65 &  &  &  &  &  \\
+0.80 &  &  &  &  &  \\
+0.95 &  &  &  &  &  \\
+\midrule
+Always-On ($\tau = 0$) & 100.0 & --- &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pareto Frontier \& Operating Point Selection}
+
+\begin{figure}[h!]
+\centering
+% Replace the placeholder box below with: \includegraphics[width=0.78\textwidth]{figures/pareto_curve.pdf}
+\fbox{\parbox[c][5.2cm][c]{0.78\textwidth}{\centering\textit{Insert End-to-End Accuracy (\%) vs.\ Estimated Latency (ms) Pareto curve here.}}}
+\caption{End-to-end accuracy versus latency $L_{\text{e2e}}(\tau)$ across threshold values $\tau$}
+\label{fig:pareto}
+\end{figure}
+
+\noindent
+\textit{Recommended Operating Threshold:} $\tau^* = \blank$
+
+\medskip
+\noindent
+\textit{Justify your selection of tau*}: [answer here]
+
+\end{document}
