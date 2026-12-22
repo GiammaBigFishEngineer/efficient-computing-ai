@@ -1,0 +1,7 @@
+# Raspberry Pi 4 (profiling + voice_monitor.py)
+onnxruntime
+tokenizers
+numpy
+redis
+adafruit-circuitpython-dht
+moonshine-voice

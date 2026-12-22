@@ -1,0 +1,6 @@
+# Deepnote notebooks, tools/ and edge_node.py (RPi also needs adafruit-circuitpython-dht)
+paho-mqtt>=2.0
+redis
+cherrypy
+requests
+matplotlib
