@@ -156,7 +156,31 @@ Uniform Static 8-bit &  &  &  &  &  \\
 
 \noindent
 
-\textit{Describe and justify your quantization pipeline design by identifying the size-bottleneck layers, the latency-bottleneck layers, and the bitwidth assigned to each:} [answer here]
+\textit{Describe and justify your quantization pipeline design by identifying the size-bottleneck layers, the latency-bottleneck layers, and the bitwidth assigned to each:}
+% DRAFT (Gianmaria). Sizes and shares measured on a stand-in with the same architecture: re-check them on the real lab 4 model.
+% Every [..] must be filled from HW2-Intent-Quantization.ipynb / measurements/ on the RPi.
+% Written for the mixA pipeline; rewrite the last two sentences if the final choice differs.
+
+\noindent\textbf{Size bottleneck.} Grouping the initializers of \texttt{intent\_classifier.onnx} by the
+operator that consumes them, the \texttt{Gather} nodes (word, position and token-type embedding
+tables; the word table alone is $30522 \times 312$ FP32) hold 67.5\,\% of the parameter bytes, the
+32 \texttt{MatMul} nodes of the four encoder layers 31.7\,\%, and the two \texttt{Gemm} nodes (pooler
+and classification head) 0.7\,\%. This is why the uniform 8-bit schemes, which quantize only
+\texttt{MatMul}/\texttt{Gemm}, cannot go below $\approx$43.7\,MB: two thirds of the file are left in FP32.
+
+\noindent\textbf{Latency bottleneck.} In the RPi~4 profiling trace of the FP32 model, \texttt{MatMul}
+kernels take [..]\,\% of the inference time, while \texttt{Gather} is a row lookup ([..]\,\%): it dominates
+the storage but not the compute.
+
+\noindent\textbf{Pipeline.} Bitwidths are therefore assigned per operator type in two sequential passes:
+(1)~\texttt{Gather} $\rightarrow$ 4-bit block-wise weight-only quantization (\texttt{GatherBlockQuantized},
+block size 128, asymmetric, opset 21), which removes the storage bottleneck and only costs the
+dequantization of the rows actually looked up; (2)~\texttt{MatMul} and \texttt{Gemm} $\rightarrow$ dynamic
+INT8 with per-channel weights, which shrinks them $4\times$ and runs them on integer GEMM kernels. The
+resulting model is 10.19\,MB ($-82\,\%$ vs.\ FP32) with [..]\,ms median latency ([..]$\times$ faster than
+FP32) and [..]\,pp accuracy change. Quantizing \texttt{MatMul} to 4~bits as well (uniform 4-bit) saves
+a further 1.47\,MB but replaces the integer GEMMs with \texttt{MatMulNBits}, which dequantizes the weights
+at run time ([..]\,ms on the RPi~4). Static INT8 was discarded because [..].
 
 % ==============================================================================
 \section{Threshold Exploration for End-to-End Staged Inference}
