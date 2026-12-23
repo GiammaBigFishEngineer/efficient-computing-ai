@@ -88,13 +88,13 @@ Complete Table~\ref{tab:rest_methods} by specifying the most appropriate HTTP me
 \toprule
 \textbf{Endpoint} & \textbf{Method} & \textbf{Reason} \\
 \midrule
-\texttt{/status} & & \\
+\texttt{/status} & \texttt{GET} & Read-only health check: it returns the state of the server and of the Redis connection without changing anything, so it is safe and idempotent (and can be polled or cached). \\
 \addlinespace
-\texttt{/stats/\{mac\_address\}} & & \\
+\texttt{/stats/\{mac\_address\}} & \texttt{GET} & Retrieves a representation of an existing resource (aggregates of the stored time series of one device); the query parameter only selects how many samples to aggregate, and no server state is modified. \\
 \addlinespace
-\texttt{/alerts/\{mac\_address\}} & & \\
+\texttt{/alerts/\{mac\_address\}} & \texttt{GET} & Reads the latest entries of the device alert log; it does not create, update or delete alerts, so it is a safe and idempotent read. \\
 \addlinespace
-\texttt{/config/\{mac\_address\}} & & \\
+\texttt{/config/\{mac\_address\}} & \texttt{PUT} & Replaces the configuration of an already registered device (identified by the URL) with the full one sent in the body. Sending the same request twice leaves the same state, i.e.\ it is idempotent, unlike \texttt{POST}, which is meant to create new resources; \texttt{DELETE} would remove the resource. \\
 \bottomrule
 \end{tabularx}
 \end{table}

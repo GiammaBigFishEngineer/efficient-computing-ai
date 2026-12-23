@@ -60,8 +60,8 @@ Il dispositivo finto usa il MAC `0xfa4e00000001`, quindi non si sovrappone al Pi
 
 ## Incongruenze nella consegna (domande aperte)
 
-- **Intervallo a 1 secondo.** La dashboard chiede `sampling_interval = 1`, ma `/config` accetta solo valori da 2 a 30: se il server segue la specifica, risponde 400. Lo scheletro segue la specifica (`MIN_SAMPLING_INTERVAL = 2`) in attesa della risposta del docente.
-- **`window_sec=30`.** Compare nella dashboard, ma `/stats` prevede solo `limit`. Proposta: supportare `limit` come da specifica e accettare in più `window_sec` come filtro facoltativo, così entrambe le letture funzionano.
+- **Intervallo a 1 secondo.** La dashboard chiede `sampling_interval = 1`, ma `/config` accetta solo valori da 2 a 30: se il server segue la specifica, risponde 400. `rest_server.ipynb` segue la specifica (`MIN_SAMPLING_INTERVAL = 2`, una costante sola da cambiare) in attesa della risposta del docente.
+- **`window_sec=30`.** Compare nella dashboard, ma `/stats` prevede solo `limit`. Il server segue la specifica (`limit`, default 10) e accetta in più `window_sec` come parametro facoltativo, che aggrega i campioni degli ultimi N secondi. Così funzionano entrambe le letture.
 - **Grafici.** I grafici del passo 4 richiedono la serie grezza, mentre l'API espone solo aggregati. La dashboard la legge da Redis con `ts().range`.
 
 ## Checklist di consegna
