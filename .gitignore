@@ -1,0 +1,29 @@
+# Secrets: Redis credentials live only in .env (local / RPi) and in Deepnote environment variables
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
+
+# ONNX models are large (gatekeeper FP32 ~36 MiB, classifier FP32 ~55 MiB): exchanged via a
+# GitHub Release, not committed. tokenizer.json and labels.json in hw2/results/ ARE committed.
+*.onnx
+*.onnx.data
+hw2/results/_tmp_*
+
+# ORT profiling traces written by profile_onnx_runtime.py
+intent_inference_*.json
+
+# LaTeX build files and submission archives
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+HW*_Group*.zip

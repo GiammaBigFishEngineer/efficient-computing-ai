@@ -1,0 +1,800 @@
+{"text": "Let's disconnect the humidity sensor from the cloud.", "label": "supported"}
+{"text": "upload sensor readings to my cloud account", "label": "supported"}
+{"text": "Set a timer for ten minutes..", "label": "other"}
+{"text": "Please keep the temperature and humidity readings on the device only.", "label": "supported"}
+{"text": "Could you disable Wi-Fi power saving on the hygrometer?", "label": "other"}
+{"text": "Could you disconnect the humidity sensor from cloud storage?", "label": "supported"}
+{"text": "Let's make readings come one second less frequently.", "label": "supported"}
+{"text": "Can you connect the humidity sensor to cloud storage for uploads?", "label": "supported"}
+{"text": "make humidity checks one second more frequent please", "label": "supported"}
+{"text": "Start sending measurements to cloud storage.", "label": "supported"}
+{"text": "Let's turn off low battery warnings on the hygrometer.", "label": "other"}
+{"text": "could you turn on display backlight for hygrometer", "label": "other"}
+{"text": "could you have the humidity sensor measure one second more often", "label": "supported"}
+{"text": "could you stop sinking the indoor sensor with my cloud account", "label": "supported"}
+{"text": "Could you put the sensor readings in the cloud?", "label": "supported"}
+{"text": "please take measurements one second less often", "label": "supported"}
+{"text": "make hygrometer wait one second longer between readings please", "label": "supported"}
+{"text": "Could you increase the humidity alarm threshold by one percent?", "label": "other"}
+{"text": "please shorten interval between checks by one second", "label": "supported"}
+{"text": "Could you sync the hygrometer with my cloud account?", "label": "supported"}
+{"text": "could you put the new readings in my cloud account", "label": "supported"}
+{"text": "Please connect the humidity sensor to cloud storage for uploads.", "label": "supported"}
+{"text": "Could you turn on the display backlight for the humidity sensor?", "label": "other"}
+{"text": "Could you delete all old readings from the cloud?", "label": "other"}
+{"text": "Let's turn on the display backlight for the humidity sensor.", "label": "other"}
+{"text": "can you turn off low battery warnings on hygrometer", "label": "other"}
+{"text": "how many measurements are saved in cloud storage please", "label": "other"}
+{"text": "Can you turn on automatic firmware updates for the humidity sensor?", "label": "other"}
+{"text": "let's make humidity checks one second less frequent", "label": "supported"}
+{"text": "put the sensor readings in the cloud please", "label": "supported"}
+{"text": "What was the room temperature an hour ago?", "label": "other"}
+{"text": "have the indoor sensor measure one second less often", "label": "supported"}
+{"text": "Put the new readings in the cloud, please.", "label": "supported"}
+{"text": "Can you upload readings to the cloud?", "label": "supported"}
+{"text": "Could you sync the humidity sensor clock with the local network?", "label": "other"}
+{"text": "Could you upload the diagnostic error log to support?", "label": "other"}
+{"text": "could you turn off cloud sinking for the hygrometer", "label": "supported"}
+{"text": "Could you set the screen timeout interval to thirty seconds?", "label": "other"}
+{"text": "could you how many measurements are saved in cloud storage", "label": "other"}
+{"text": "enable cloud backups for the monitor please", "label": "supported"}
+{"text": "Please connect the hygrometer to the cloud for uploads.", "label": "supported"}
+{"text": "disable wifi power saving on the indoor sensor please", "label": "other"}
+{"text": "could you how many measurements are saved in my cloud account", "label": "other"}
+{"text": "Share sensor readings with my cloud account.", "label": "supported"}
+{"text": "could you turn on cloud syncing for the indoor sensor", "label": "supported"}
+{"text": "Could you keep the temperature and humidity readings on the device only?", "label": "supported"}
+{"text": "Turn off the status LED on the indoor sensor, please.", "label": "other"}
+{"text": "Let's disable cloud backups for the hygrometer.", "label": "supported"}
+{"text": "Can you stop uploading sensor measurements from the humidity sensor?", "label": "supported"}
+{"text": "stop uploading measurements from monitor", "label": "supported"}
+{"text": "Can you upload sensor measurements to the cloud?", "label": "supported"}
+{"text": "Could you stop uploading readings from the hygrometer?", "label": "supported"}
+{"text": "Please turn off low battery warnings on the hygrometer.", "label": "other"}
+{"text": "Take sensor readings one second less often, please.", "label": "supported"}
+{"text": "stop sinking the indoor sensor with the cloud", "label": "supported"}
+{"text": "what was the humidity level this morning", "label": "other"}
+{"text": "please increase the humidity alarm threshold by one percent", "label": "other"}
+{"text": "can you disable wifi power saving on the monitor", "label": "other"}
+{"text": "Wait one second before reading the temperature aloud, please.", "label": "other"}
+{"text": "Increase the display brightness by one step, please.", "label": "other"}
+{"text": "stop syncing the monitor with cloud storage", "label": "supported"}
+{"text": "Let's upload sensor measurements to my cloud account.", "label": "supported"}
+{"text": "Let's upload temperature and humidity readings to cloud storage.", "label": "supported"}
+{"text": "Could you turn on cloud syncing for the hygrometer?", "label": "supported"}
+{"text": "can you enable bluetooth pairing on the monitor", "label": "other"}
+{"text": "stop sending measurements to cloud storage please", "label": "supported"}
+{"text": "Stop uploading new readings from the monitor, please.", "label": "supported"}
+{"text": "Upload measurements to the cloud, please.", "label": "supported"}
+{"text": "let's disable wifi power saving on hygrometer", "label": "other"}
+{"text": "Please turn off the status LED on the humidity sensor.", "label": "other"}
+{"text": "Stop sending readings to my cloud account, please.", "label": "supported"}
+{"text": "can you turn off the status led on the monitor", "label": "other"}
+{"text": "Let's start sending readings to my cloud account.", "label": "supported"}
+{"text": "let's enable bluetooth pairing on the humidity sensor", "label": "other"}
+{"text": "Let's stop uploading temperature and humidity readings from the hygrometer.", "label": "supported"}
+{"text": "let's stop uploading readings from indoor sensor", "label": "supported"}
+{"text": "Can you change the temperature unit to Celsius?", "label": "other"}
+{"text": "Please upload the diagnostic error log to support.", "label": "other"}
+{"text": "please keep measurements on device only", "label": "supported"}
+{"text": "could you connect the monitor to my cloud account for uploads", "label": "supported"}
+{"text": "Check if cloud storage is reachable right now.", "label": "other"}
+{"text": "turn on automatic firmware updates for the humidity sensor please", "label": "other"}
+{"text": "Could you Export last week's readings to a CSV file.?", "label": "other"}
+{"text": "Can you what is the current sampling interval of the indoor sensor?", "label": "other"}
+{"text": "Could you sync the monitor with cloud storage?", "label": "supported"}
+{"text": "please set the screen timeout interval to thirty seconds", "label": "other"}
+{"text": "start sending readings to cloud storage", "label": "supported"}
+{"text": "Can you turn off low battery warnings on the humidity sensor?", "label": "other"}
+{"text": "Take temperature and humidity readings one second less often.", "label": "supported"}
+{"text": "Turn on the display backlight for the humidity sensor.", "label": "other"}
+{"text": "could you check if cloud storage is reachable right now", "label": "other"}
+{"text": "Start sending sensor readings to my cloud account.", "label": "supported"}
+{"text": "How much battery is left in the indoor sensor?", "label": "other"}
+{"text": "Turn off the status LED on the humidity sensor.", "label": "other"}
+{"text": "Stop uploading sensor readings from the humidity sensor, please.", "label": "supported"}
+{"text": "can you stop uploading temperature and humidity readings from hygrometer", "label": "supported"}
+{"text": "Could you check if my cloud account is reachable right now?", "label": "other"}
+{"text": "Let's space the sensor readings one second farther apart.", "label": "supported"}
+{"text": "What was the humidity level five minutes ago?", "label": "other"}
+{"text": "Let's connect the indoor sensor to the cloud for uploads.", "label": "supported"}
+{"text": "play some relaxing music while i work", "label": "other"}
+{"text": "Please turn on cloud syncing for the indoor sensor.", "label": "supported"}
+{"text": "could you tell me the humidity level", "label": "other"}
+{"text": "Could you turn on cloud syncing for the humidity sensor?", "label": "supported"}
+{"text": "Stop sending temperature and humidity readings to my cloud account, please.", "label": "supported"}
+{"text": "turn off low battery warnings on humidity sensor", "label": "other"}
+{"text": "Stop sending new readings to cloud storage, please.", "label": "supported"}
+{"text": "Stop uploading temperature and humidity readings from the hygrometer.", "label": "supported"}
+{"text": "could you turn off low battery warnings on the humidity sensor", "label": "other"}
+{"text": "Please Remind me to call Sam at six..", "label": "other"}
+{"text": "sync the indoor sensor with the cloud please", "label": "supported"}
+{"text": "Let's disable Wi-Fi power saving on the indoor sensor.", "label": "other"}
+{"text": "what is current sampling interval of monitor please", "label": "other"}
+{"text": "Can you Play some relaxing music while I work.?", "label": "other"}
+{"text": "let's enable bluetooth pairing on indoor sensor", "label": "other"}
+{"text": "please make the monitor beep once every ten seconds", "label": "other"}
+{"text": "Let's Restart the hygrometer and check its connection..", "label": "other"}
+{"text": "Could you put the measurements in my cloud account?", "label": "supported"}
+{"text": "Make the indoor sensor wait one second less between readings, please.", "label": "supported"}
+{"text": "Could you stop syncing the humidity sensor with the cloud?", "label": "supported"}
+{"text": "begin remote logging of sensor readings", "label": "supported"}
+{"text": "Please put the temperature and humidity readings in the cloud.", "label": "supported"}
+{"text": "Disable cloud backups for the humidity sensor.", "label": "supported"}
+{"text": "How much battery is left in the monitor?", "label": "other"}
+{"text": "Could you turn on automatic firmware updates for the monitor?", "label": "other"}
+{"text": "turn on automatic firmware updates for the hygrometer", "label": "other"}
+{"text": "Please stop sending new readings to my cloud account.", "label": "supported"}
+{"text": "What was the last sensor reading five minutes ago?", "label": "other"}
+{"text": "Let's delete all old readings from cloud storage.", "label": "other"}
+{"text": "Could you disconnect the hygrometer from my cloud account?", "label": "supported"}
+{"text": "Let's what is the current sampling interval of the hygrometer.", "label": "other"}
+{"text": "stop sending sensor measurements to the cloud", "label": "supported"}
+{"text": "Let's delete all old readings from my cloud account.", "label": "other"}
+{"text": "Please how many measurements are saved in my cloud account.", "label": "other"}
+{"text": "Enable Bluetooth pairing on the humidity sensor.", "label": "other"}
+{"text": "Could you disable automatic uploads from the indoor sensor?", "label": "supported"}
+{"text": "Let's connect the monitor to my cloud account for uploads.", "label": "supported"}
+{"text": "Could you disconnect the monitor from cloud storage?", "label": "supported"}
+{"text": "Sync the monitor clock with the local network, please.", "label": "other"}
+{"text": "Could you enable Bluetooth pairing on the monitor?", "label": "other"}
+{"text": "can you what is the current sampling interval of the monitor", "label": "other"}
+{"text": "Could you Restart the monitor and check its connection.?", "label": "other"}
+{"text": "Wait one second less before taking each reading, please.", "label": "supported"}
+{"text": "Can you increase the humidity alarm threshold by one percent?", "label": "other"}
+{"text": "Upload measurements to my cloud account, please.", "label": "supported"}
+{"text": "Can you make the monitor beep once every ten seconds?", "label": "other"}
+{"text": "Can you Read the last measurement aloud, please.?", "label": "other"}
+{"text": "Could you disable Wi-Fi power saving on the humidity sensor?", "label": "other"}
+{"text": "Turn off low battery warnings on the humidity sensor, please.", "label": "other"}
+{"text": "Disconnect the indoor sensor from cloud storage, please.", "label": "supported"}
+{"text": "please set timer for ten minutes", "label": "other"}
+{"text": "Restart the monitor and check its connection..", "label": "other"}
+{"text": "Let's what is the current sampling interval of the monitor.", "label": "other"}
+{"text": "have the humidity sensor measure one second more often", "label": "supported"}
+{"text": "Turn off low battery warnings on the monitor.", "label": "other"}
+{"text": "Please start sending temperature and humidity readings to cloud storage.", "label": "supported"}
+{"text": "Stop sending sensor readings to my cloud account, please.", "label": "supported"}
+{"text": "Let's turn off the status LED on the humidity sensor.", "label": "other"}
+{"text": "please enable bluetooth pairing on indoor sensor", "label": "other"}
+{"text": "Please keep the readings on the device only.", "label": "supported"}
+{"text": "Make the humidity sensor wait one second less between readings, please.", "label": "supported"}
+{"text": "Make the humidity sensor wait one second less between readings.", "label": "supported"}
+{"text": "how many measurements are saved in cloud storage", "label": "other"}
+{"text": "please what is the current sampling interval of the humidity sensor", "label": "other"}
+{"text": "Can you start sending sensor measurements to cloud storage?", "label": "supported"}
+{"text": "What is the current sampling interval of the hygrometer.", "label": "other"}
+{"text": "Let's turn on cloud syncing for the monitor.", "label": "supported"}
+{"text": "Let's stop sending measurements to the cloud.", "label": "supported"}
+{"text": "Can you sync the monitor with my cloud account?", "label": "supported"}
+{"text": "Could you disconnect the hygrometer from cloud storage?", "label": "supported"}
+{"text": "can you make humidity sensor beep once every ten seconds", "label": "other"}
+{"text": "Can you Tell me a joke.?", "label": "other"}
+{"text": "Please stop syncing the indoor sensor with the cloud.", "label": "supported"}
+{"text": "could you decrease the speaker volume by one step", "label": "other"}
+{"text": "What was the humidity level an hour ago?", "label": "other"}
+{"text": "Please turn on cloud syncing for the hygrometer.", "label": "supported"}
+{"text": "Please turn off low battery warnings on the humidity sensor.", "label": "other"}
+{"text": "Please have the hygrometer measure one second less often.", "label": "supported"}
+{"text": "can you turn on the display backlight for the monitor", "label": "other"}
+{"text": "let's stop sending sensor readings to my cloud account", "label": "supported"}
+{"text": "Could you enable Bluetooth pairing on the indoor sensor?", "label": "other"}
+{"text": "Could you check if the cloud is reachable right now?", "label": "other"}
+{"text": "Stop sending battery alerts to my phone.", "label": "other"}
+{"text": "Set cloud sync to on for the monitor, please.", "label": "supported"}
+{"text": "Let's turn off low battery warnings on the monitor.", "label": "other"}
+{"text": "Can you Set a timer for ten minutes.?", "label": "other"}
+{"text": "Let's upload readings to the cloud.", "label": "supported"}
+{"text": "Start sending sensor measurements to my cloud account, please.", "label": "supported"}
+{"text": "Let's put the sensor readings in cloud storage.", "label": "supported"}
+{"text": "put new readings in my cloud account please", "label": "supported"}
+{"text": "Could you make the hygrometer wait one second longer between readings?", "label": "supported"}
+{"text": "Put the readings in my cloud account.", "label": "supported"}
+{"text": "could you tell me a joke", "label": "other"}
+{"text": "what was the temperature this morning", "label": "other"}
+{"text": "Can you put the measurements in my cloud account?", "label": "supported"}
+{"text": "Can you turn on the display backlight for the humidity sensor?", "label": "other"}
+{"text": "Please enable automatic uploads from the hygrometer.", "label": "supported"}
+{"text": "let's sync monitor with my cloud account", "label": "supported"}
+{"text": "Decrease the speaker volume by one step.", "label": "other"}
+{"text": "Please disable Wi-Fi power saving on the indoor sensor.", "label": "other"}
+{"text": "let's turn on cloud sinking for indoor sensor", "label": "supported"}
+{"text": "Take sensor measurements one second more often, please.", "label": "supported"}
+{"text": "Can you stop sending sensor readings to the cloud?", "label": "supported"}
+{"text": "Can you turn off the status LED on the indoor sensor?", "label": "other"}
+{"text": "Can you check if my cloud account is reachable right now?", "label": "other"}
+{"text": "Could you disable cloud backups for the indoor sensor?", "label": "supported"}
+{"text": "upload the diagnostic error log to support", "label": "other"}
+{"text": "could you make the monitor wait one second less between readings", "label": "supported"}
+{"text": "Could you take sensor measurements one second more often?", "label": "supported"}
+{"text": "Restart the humidity sensor and check its connection..", "label": "other"}
+{"text": "sync the monitor clock with the local network", "label": "other"}
+{"text": "Increase the humidity alarm threshold by one percent, please.", "label": "other"}
+{"text": "could you take sensor readings one second less often", "label": "supported"}
+{"text": "Start sending new readings to cloud storage.", "label": "supported"}
+{"text": "Connect the monitor to my cloud account for uploads.", "label": "supported"}
+{"text": "Remove one second from the gap between measurements, please.", "label": "supported"}
+{"text": "Could you what is the current sampling interval of the humidity sensor?", "label": "other"}
+{"text": "could you sync the monitor clock with the local network", "label": "other"}
+{"text": "restart the high grometer and check its connection", "label": "other"}
+{"text": "let's set cloud sync to on for the indoor sensor", "label": "supported"}
+{"text": "Could you start sending sensor measurements to the cloud?", "label": "supported"}
+{"text": "Have the monitor measure one second less often, please.", "label": "supported"}
+{"text": "How much battery is left in the humidity sensor?", "label": "other"}
+{"text": "turn on the display backlight for the high grometer", "label": "other"}
+{"text": "Read the last measurement aloud, please..", "label": "other"}
+{"text": "can you make the indoor sensor wait one second less between readings", "label": "supported"}
+{"text": "could you put sensor measurements in cloud storage", "label": "supported"}
+{"text": "please enable automatic uploads from the humidity sensor", "label": "supported"}
+{"text": "let's turn on the display backlight for the high grometer", "label": "other"}
+{"text": "let's stop sharing readings with my cloud account", "label": "supported"}
+{"text": "Please connect the monitor to cloud storage for uploads.", "label": "supported"}
+{"text": "Connect the indoor sensor to my cloud account for uploads, please.", "label": "supported"}
+{"text": "let's stop remote logging of sensor readings", "label": "supported"}
+{"text": "Turn off low battery warnings on the hygrometer.", "label": "other"}
+{"text": "Can you begin remote logging of measurements?", "label": "supported"}
+{"text": "Can you keep the new readings on the device only?", "label": "supported"}
+{"text": "Could you turn off low battery warnings on the hygrometer?", "label": "other"}
+{"text": "Sync the hygrometer with cloud storage.", "label": "supported"}
+{"text": "Make the humidity sensor beep once every ten seconds.", "label": "other"}
+{"text": "can you turn off low battery warnings on the indoor sensor", "label": "other"}
+{"text": "Stop remote logging of sensor readings, please.", "label": "supported"}
+{"text": "let's start sending measurements to the cloud", "label": "supported"}
+{"text": "Please turn off the status LED on the hygrometer.", "label": "other"}
+{"text": "delete all old readings from my cloud account", "label": "other"}
+{"text": "let's increase the humidity alarm threshold by one percent", "label": "other"}
+{"text": "Make the indoor sensor beep once every ten seconds.", "label": "other"}
+{"text": "Can you make the indoor sensor beep once every ten seconds?", "label": "other"}
+{"text": "Could you stop uploading sensor measurements from the indoor sensor?", "label": "supported"}
+{"text": "Let's set the sampling interval one second higher.", "label": "supported"}
+{"text": "Please stop uploading sensor measurements from the monitor.", "label": "supported"}
+{"text": "Could you stop sharing temperature and humidity readings with my cloud account?", "label": "supported"}
+{"text": "turn on automatic firmware updates for the indoor sensor", "label": "other"}
+{"text": "upload sensor readings to cloud storage please", "label": "supported"}
+{"text": "Make the humidity sensor beep once every ten seconds, please.", "label": "other"}
+{"text": "Could you stop uploading readings from the indoor sensor?", "label": "supported"}
+{"text": "Stop uploading readings from the monitor, please.", "label": "supported"}
+{"text": "Can you turn off the status LED on the humidity sensor?", "label": "other"}
+{"text": "Stop uploading temperature and humidity readings from the monitor, please.", "label": "supported"}
+{"text": "please make the humidity sensor beep once every ten seconds", "label": "other"}
+{"text": "Please stop sharing sensor measurements with my cloud account.", "label": "supported"}
+{"text": "Set the screen timeout interval to thirty seconds.", "label": "other"}
+{"text": "What was the battery level an hour ago?", "label": "other"}
+{"text": "could you upload sensor measurements to the cloud", "label": "supported"}
+{"text": "Please share temperature and humidity readings with my cloud account.", "label": "supported"}
+{"text": "Could you take readings one second more often?", "label": "supported"}
+{"text": "Let's turn off low battery warnings on the humidity sensor.", "label": "other"}
+{"text": "could you enable bluetooth pairing on the humidity sensor", "label": "other"}
+{"text": "Could you wait one second before reading the temperature aloud?", "label": "other"}
+{"text": "set screen timeout interval to thirty seconds please", "label": "other"}
+{"text": "decrease the temperature alert limit by one degree", "label": "other"}
+{"text": "Stop uploading sensor readings from the indoor sensor, please.", "label": "supported"}
+{"text": "bring the sensor readings one second closer together", "label": "supported"}
+{"text": "Upload sensor readings to my cloud account, please.", "label": "supported"}
+{"text": "Disable Wi-Fi power saving on the humidity sensor.", "label": "other"}
+{"text": "let's start sending readings to cloud storage", "label": "supported"}
+{"text": "What was the humidity level yesterday?", "label": "other"}
+{"text": "Can you how many measurements are saved in cloud storage?", "label": "other"}
+{"text": "can you sink the humidity sensor with my cloud account", "label": "supported"}
+{"text": "Turn on cloud syncing for the indoor sensor, please.", "label": "supported"}
+{"text": "let's make the monitor beep once every ten seconds", "label": "other"}
+{"text": "disable automatic uploads from the indoor sensor", "label": "supported"}
+{"text": "Please what is the current sampling interval of the indoor sensor.", "label": "other"}
+{"text": "could you take temperature and humidity readings one second less often", "label": "supported"}
+{"text": "how much battery is left in the high grometer", "label": "other"}
+{"text": "can you change the temperature unit to fahrenheit", "label": "other"}
+{"text": "Restart the monitor and check its connection., please.", "label": "other"}
+{"text": "Please upload temperature and humidity readings to cloud storage.", "label": "supported"}
+{"text": "please stop uploading readings from hygrometer", "label": "supported"}
+{"text": "can you set screen timeout interval to thirty seconds", "label": "other"}
+{"text": "Please sync the monitor with my cloud account.", "label": "supported"}
+{"text": "Extend the interval between checks by one second.", "label": "supported"}
+{"text": "let's keep the sensor measurements on the device only", "label": "supported"}
+{"text": "could you turn off the status led on the indoor sensor", "label": "other"}
+{"text": "Could you stop remote logging of temperature and humidity readings?", "label": "supported"}
+{"text": "Can you disable automatic uploads from the indoor sensor?", "label": "supported"}
+{"text": "Could you upload sensor readings to my cloud account?", "label": "supported"}
+{"text": "Let's stop sharing measurements with my cloud account.", "label": "supported"}
+{"text": "turn off low battery warnings on the monitor please", "label": "other"}
+{"text": "Disable Wi-Fi power saving on the hygrometer.", "label": "other"}
+{"text": "Can you connect the hygrometer to cloud storage for uploads?", "label": "supported"}
+{"text": "Start sending new readings to cloud storage, please.", "label": "supported"}
+{"text": "Can you stop sending measurements to my cloud account?", "label": "supported"}
+{"text": "Can you start sending new readings to the cloud?", "label": "supported"}
+{"text": "Sync the hygrometer clock with the local network.", "label": "other"}
+{"text": "Upload readings to my cloud account.", "label": "supported"}
+{"text": "can you turn on automatic firmware updates for indoor sensor", "label": "other"}
+{"text": "Let's turn off cloud syncing for the monitor.", "label": "supported"}
+{"text": "make the indoor sensor beep once every ten seconds please", "label": "other"}
+{"text": "Can you have the humidity sensor measure one second less often?", "label": "supported"}
+{"text": "stop sending readings to the cloud", "label": "supported"}
+{"text": "Let's sync the hygrometer clock with the local network.", "label": "other"}
+{"text": "Please enable Bluetooth pairing on the humidity sensor.", "label": "other"}
+{"text": "check if the cloud is reachable right now", "label": "other"}
+{"text": "Make the monitor beep once every ten seconds, please.", "label": "other"}
+{"text": "could you stop remote logging of sensor measurements", "label": "supported"}
+{"text": "Enable automatic uploads from the humidity sensor, please.", "label": "supported"}
+{"text": "Please disable Wi-Fi power saving on the monitor.", "label": "other"}
+{"text": "Begin remote logging of readings, please.", "label": "supported"}
+{"text": "Please stop sharing temperature and humidity readings with my cloud account.", "label": "supported"}
+{"text": "disable automatic uploads from the monitor", "label": "supported"}
+{"text": "What is the current sampling interval of the humidity sensor.", "label": "other"}
+{"text": "Please make the monitor wait one second longer between readings.", "label": "supported"}
+{"text": "Let's how many measurements are saved in cloud storage.", "label": "other"}
+{"text": "Enable Bluetooth pairing on the monitor, please.", "label": "other"}
+{"text": "share temperature and humidity readings with my cloud account please", "label": "supported"}
+{"text": "Let's upload readings to my cloud account.", "label": "supported"}
+{"text": "increase the humidity alarm threshold by one percent", "label": "other"}
+{"text": "Turn on the living room lights..", "label": "other"}
+{"text": "Can you start sending measurements to the cloud?", "label": "supported"}
+{"text": "Let's Read the last measurement aloud, please..", "label": "other"}
+{"text": "Let's start sending measurements to cloud storage.", "label": "supported"}
+{"text": "Let's make the indoor sensor beep once every ten seconds.", "label": "other"}
+{"text": "Please Restart the humidity sensor and check its connection..", "label": "other"}
+{"text": "Let's Restart the monitor and check its connection..", "label": "other"}
+{"text": "Tell me a joke..", "label": "other"}
+{"text": "put the measurements in my cloud account please", "label": "supported"}
+{"text": "Sync the hygrometer with my cloud account.", "label": "supported"}
+{"text": "keep the monitor's measurements offline", "label": "supported"}
+{"text": "Could you disable cloud backups for the hygrometer?", "label": "supported"}
+{"text": "Let's what is the current sampling interval of the humidity sensor.", "label": "other"}
+{"text": "Let's stop sending temperature and humidity readings to cloud storage.", "label": "supported"}
+{"text": "Enable cloud backups for the indoor sensor.", "label": "supported"}
+{"text": "Export last week's readings to a CSV file..", "label": "other"}
+{"text": "Please delete all old readings from the cloud.", "label": "other"}
+{"text": "Could you Set a timer for ten minutes.?", "label": "other"}
+{"text": "Please put the sensor measurements in my cloud account.", "label": "supported"}
+{"text": "what was the last sensor reading yesterday", "label": "other"}
+{"text": "Please extend the interval between checks by one second.", "label": "supported"}
+{"text": "Please connect the indoor sensor to my cloud account for uploads.", "label": "supported"}
+{"text": "Please turn off the status LED on the monitor.", "label": "other"}
+{"text": "Connect the indoor sensor to cloud storage for uploads.", "label": "supported"}
+{"text": "Can you what is the current sampling interval of the humidity sensor?", "label": "other"}
+{"text": "Read the last measurement aloud, please., please.", "label": "other"}
+{"text": "Please put the temperature and humidity readings in cloud storage.", "label": "supported"}
+{"text": "Please start sending sensor readings to cloud storage.", "label": "supported"}
+{"text": "what is the current sampling interval of the monitor", "label": "other"}
+{"text": "Could you Restart the humidity sensor and check its connection.?", "label": "other"}
+{"text": "Can you put the readings in cloud storage?", "label": "supported"}
+{"text": "Could you turn off low battery warnings on the monitor?", "label": "other"}
+{"text": "Please turn on the display backlight for the hygrometer.", "label": "other"}
+{"text": "What's the last sensor reading right now?", "label": "other"}
+{"text": "Let's Tell me a joke..", "label": "other"}
+{"text": "Please share readings with my cloud account.", "label": "supported"}
+{"text": "Turn off low battery warnings on the indoor sensor, please.", "label": "other"}
+{"text": "Decrease the sampling interval by one second, please.", "label": "supported"}
+{"text": "Let's keep the indoor sensor's measurements offline.", "label": "supported"}
+{"text": "Please put the sensor readings in my cloud account.", "label": "supported"}
+{"text": "Can you turn on the display backlight for the hygrometer?", "label": "other"}
+{"text": "Upload measurements to the cloud.", "label": "supported"}
+{"text": "please keep the humidity sensor's measurements offline", "label": "supported"}
+{"text": "Let's put the readings in the cloud.", "label": "supported"}
+{"text": "Turn on automatic firmware updates for the indoor sensor, please.", "label": "other"}
+{"text": "Put the sensor readings in cloud storage, please.", "label": "supported"}
+{"text": "Can you turn off low battery warnings on the monitor?", "label": "other"}
+{"text": "could you sink the humidity sensor with cloud storage", "label": "supported"}
+{"text": "Could you sync the monitor with my cloud account?", "label": "supported"}
+{"text": "Could you enable Bluetooth pairing on the hygrometer?", "label": "other"}
+{"text": "let's enable bluetooth pairing on the monitor", "label": "other"}
+{"text": "Please set cloud sync to on for the indoor sensor.", "label": "supported"}
+{"text": "Please check if cloud storage is reachable right now.", "label": "other"}
+{"text": "Turn on the display backlight for the monitor.", "label": "other"}
+{"text": "Let's share sensor readings with my cloud account.", "label": "supported"}
+{"text": "Please Turn on the living room lights..", "label": "other"}
+{"text": "Please check if my cloud account is reachable right now.", "label": "other"}
+{"text": "Enable Bluetooth pairing on the hygrometer, please.", "label": "other"}
+{"text": "Turn on automatic firmware updates for the monitor.", "label": "other"}
+{"text": "Decrease the speaker volume by one step, please.", "label": "other"}
+{"text": "Please upload sensor measurements to my cloud account.", "label": "supported"}
+{"text": "start sending measurements to my cloud account", "label": "supported"}
+{"text": "Can you delete all old readings from cloud storage?", "label": "other"}
+{"text": "start sending measurements to cloud storage", "label": "supported"}
+{"text": "Make the monitor wait one second longer between readings, please.", "label": "supported"}
+{"text": "switch on automatic cloud syncing please", "label": "supported"}
+{"text": "Stop sharing sensor measurements with my cloud account, please.", "label": "supported"}
+{"text": "Let's stop uploading temperature and humidity readings from the humidity sensor.", "label": "supported"}
+{"text": "Stop syncing the hygrometer with my cloud account.", "label": "supported"}
+{"text": "Turn off low battery warnings on the indoor sensor.", "label": "other"}
+{"text": "Please turn on automatic firmware updates for the monitor.", "label": "other"}
+{"text": "Let's what is the current sampling interval of the indoor sensor.", "label": "other"}
+{"text": "let's turn on automatic firmware updates for the hygrometer", "label": "other"}
+{"text": "could you make humidity checks one second less frequent", "label": "supported"}
+{"text": "Could you make the hygrometer beep once every ten seconds?", "label": "other"}
+{"text": "make the humidity sensor wait one second longer between readings please", "label": "supported"}
+{"text": "can you disconnect the monitor from the cloud", "label": "supported"}
+{"text": "Could you stop syncing the hygrometer with the cloud?", "label": "supported"}
+{"text": "Can you turn on cloud syncing for the hygrometer?", "label": "supported"}
+{"text": "Connect the hygrometer to cloud storage for uploads, please.", "label": "supported"}
+{"text": "is the humidity level too high in here", "label": "other"}
+{"text": "can you make readings come one second less frequently", "label": "supported"}
+{"text": "Disconnect the humidity sensor from the cloud, please.", "label": "supported"}
+{"text": "Please stop uploading sensor readings from the indoor sensor.", "label": "supported"}
+{"text": "Please keep the new readings on the device only.", "label": "supported"}
+{"text": "What is the current sampling interval of the hygrometer, please.", "label": "other"}
+{"text": "Can you stop uploading sensor measurements from the hygrometer?", "label": "supported"}
+{"text": "please stop syncing the indoor sensor with my cloud account", "label": "supported"}
+{"text": "Can you stop sending readings to my cloud account?", "label": "supported"}
+{"text": "Can you delete all old readings from my cloud account?", "label": "other"}
+{"text": "Let's make the humidity sensor beep once every ten seconds.", "label": "other"}
+{"text": "Set a timer for ten minutes., please.", "label": "other"}
+{"text": "Turn on the display backlight for the indoor sensor, please.", "label": "other"}
+{"text": "Can you set cloud sync to on for the monitor?", "label": "supported"}
+{"text": "Can you delete all old readings from the cloud?", "label": "other"}
+{"text": "can you disable cloud backups for the indoor sensor", "label": "supported"}
+{"text": "Let's Set a timer for ten minutes..", "label": "other"}
+{"text": "Let's take sensor measurements one second less often.", "label": "supported"}
+{"text": "Can you sync the monitor clock with the local network?", "label": "other"}
+{"text": "tell me a joke", "label": "other"}
+{"text": "please enable bluetooth pairing on the monitor", "label": "other"}
+{"text": "Can you start sending new readings to my cloud account?", "label": "supported"}
+{"text": "could you stop sending sensor readings to the cloud", "label": "supported"}
+{"text": "Keep the sensor measurements on the device only.", "label": "supported"}
+{"text": "Let's put the sensor measurements in the cloud.", "label": "supported"}
+{"text": "let's disconnect the monitor from the cloud", "label": "supported"}
+{"text": "Let's take temperature and humidity readings one second more often.", "label": "supported"}
+{"text": "Could you start sending readings to my cloud account?", "label": "supported"}
+{"text": "Please wait one second less before taking each reading.", "label": "supported"}
+{"text": "Let's disable automatic uploads from the indoor sensor.", "label": "supported"}
+{"text": "Can you put the sensor measurements in cloud storage?", "label": "supported"}
+{"text": "What's the humidity level right now?", "label": "other"}
+{"text": "Could you disable cloud backups for the monitor?", "label": "supported"}
+{"text": "Let's check if cloud storage is reachable right now.", "label": "other"}
+{"text": "what was the room temperature yesterday", "label": "other"}
+{"text": "Can you upload the diagnostic error log to support?", "label": "other"}
+{"text": "Wait one second before reading the temperature aloud.", "label": "other"}
+{"text": "Disable Wi-Fi power saving on the hygrometer, please.", "label": "other"}
+{"text": "Let's connect the humidity sensor to cloud storage for uploads.", "label": "supported"}
+{"text": "could you stop remote logging of readings", "label": "supported"}
+{"text": "Can you put the temperature and humidity readings in cloud storage?", "label": "supported"}
+{"text": "Sync the humidity sensor clock with the local network.", "label": "other"}
+{"text": "restart the indoor sensor and check its connection", "label": "other"}
+{"text": "turn on automatic firmware updates for the high grometer", "label": "other"}
+{"text": "Can you add one second to the gap between measurements?", "label": "supported"}
+{"text": "Can you disconnect the monitor from cloud storage?", "label": "supported"}
+{"text": "let's decrease speaker volume by one step", "label": "other"}
+{"text": "Disable Wi-Fi power saving on the indoor sensor.", "label": "other"}
+{"text": "Start sending new readings to the cloud.", "label": "supported"}
+{"text": "Turn on the living room lights., please.", "label": "other"}
+{"text": "let's start sending temperature and humidity readings to the cloud", "label": "supported"}
+{"text": "what was battery level five minutes ago", "label": "other"}
+{"text": "set cloud sink to on for the high grometer please", "label": "supported"}
+{"text": "Can you check if the cloud is reachable right now?", "label": "other"}
+{"text": "Could you delete all old readings from cloud storage?", "label": "other"}
+{"text": "could you turn off status led on hygrometer", "label": "other"}
+{"text": "Check if the cloud is reachable right now, please.", "label": "other"}
+{"text": "Stop syncing the monitor with the cloud.", "label": "supported"}
+{"text": "Export last week's readings to a CSV file., please.", "label": "other"}
+{"text": "keep the new readings on the device only", "label": "supported"}
+{"text": "Upload measurements to cloud storage, please.", "label": "supported"}
+{"text": "Let's disable Wi-Fi power saving on the monitor.", "label": "other"}
+{"text": "Please increase the display brightness by one step.", "label": "other"}
+{"text": "What was the temperature five minutes ago?", "label": "other"}
+{"text": "Can you disable Wi-Fi power saving on the indoor sensor?", "label": "other"}
+{"text": "Let's upload sensor readings to my cloud account.", "label": "supported"}
+{"text": "Can you connect the humidity sensor to the cloud for uploads?", "label": "supported"}
+{"text": "can you sink the hygrometer clock with the local network", "label": "other"}
+{"text": "Can you put the measurements in cloud storage?", "label": "supported"}
+{"text": "Can you decrease the temperature alert limit by one degree?", "label": "other"}
+{"text": "Stop uploading readings from the hygrometer.", "label": "supported"}
+{"text": "turn on automatic firmware updates for the humidity sensor", "label": "other"}
+{"text": "Let's share measurements with my cloud account.", "label": "supported"}
+{"text": "Stop remote logging of measurements.", "label": "supported"}
+{"text": "Let's turn on the display backlight for the indoor sensor.", "label": "other"}
+{"text": "Could you Remind me to call Sam at six.?", "label": "other"}
+{"text": "let's how many measurements are saved in my cloud account", "label": "other"}
+{"text": "Play some relaxing music while I work., please.", "label": "other"}
+{"text": "Stop syncing the hygrometer with my cloud account, please.", "label": "supported"}
+{"text": "Please turn off low battery warnings on the monitor.", "label": "other"}
+{"text": "Could you increase the display brightness by one step?", "label": "other"}
+{"text": "Disable Wi-Fi power saving on the monitor, please.", "label": "other"}
+{"text": "Please put the readings in my cloud account.", "label": "supported"}
+{"text": "Let's Restart the humidity sensor and check its connection..", "label": "other"}
+{"text": "Can you enable Bluetooth pairing on the indoor sensor?", "label": "other"}
+{"text": "Can you begin remote logging of temperature and humidity readings?", "label": "supported"}
+{"text": "Delete all old readings from cloud storage, please.", "label": "other"}
+{"text": "Can you turn on automatic firmware updates for the monitor?", "label": "other"}
+{"text": "Let's turn off the status LED on the hygrometer.", "label": "other"}
+{"text": "restart the high grometer and check its connection", "label": "other"}
+{"text": "Let's increase the display brightness by one step.", "label": "other"}
+{"text": "Could you delete all old readings from my cloud account?", "label": "other"}
+{"text": "Let's enable cloud backups for the humidity sensor.", "label": "supported"}
+{"text": "Enable Bluetooth pairing on the indoor sensor.", "label": "other"}
+{"text": "Have the humidity sensor measure one second less often.", "label": "supported"}
+{"text": "Could you turn off the status LED on the monitor?", "label": "other"}
+{"text": "Please take new readings one second more often.", "label": "supported"}
+{"text": "Can you set cloud sync to on for the indoor sensor?", "label": "supported"}
+{"text": "Could you stop uploading temperature and humidity readings from the monitor?", "label": "supported"}
+{"text": "Put the readings in my cloud account, please.", "label": "supported"}
+{"text": "Let's stop sending temperature and humidity readings to my cloud account.", "label": "supported"}
+{"text": "Let's keep the readings on the device only.", "label": "supported"}
+{"text": "Please how many measurements are saved in the cloud.", "label": "other"}
+{"text": "can you stop sharing sensor readings with my cloud account", "label": "supported"}
+{"text": "Could you turn on the display backlight for the monitor?", "label": "other"}
+{"text": "let's set cloud sync to on for monitor", "label": "supported"}
+{"text": "Turn on the display backlight for the hygrometer, please.", "label": "other"}
+{"text": "Keep the sensor readings on the device only.", "label": "supported"}
+{"text": "Turn on the display backlight for the humidity sensor, please.", "label": "other"}
+{"text": "Please stop sending battery alerts to my phone.", "label": "other"}
+{"text": "enable bluetooth pairing on the monitor", "label": "other"}
+{"text": "Have the hygrometer measure one second less often.", "label": "supported"}
+{"text": "could you share readings with my cloud account", "label": "supported"}
+{"text": "Let's connect the indoor sensor to cloud storage for uploads.", "label": "supported"}
+{"text": "Make the monitor wait one second longer between readings.", "label": "supported"}
+{"text": "Let's stop uploading new readings from the humidity sensor.", "label": "supported"}
+{"text": "Will it rain tomorrow afternoon?", "label": "other"}
+{"text": "Put the sensor readings in the cloud.", "label": "supported"}
+{"text": "Put the new readings in the cloud.", "label": "supported"}
+{"text": "could you upload readings to the cloud", "label": "supported"}
+{"text": "Please Read the last measurement aloud, please..", "label": "other"}
+{"text": "make the hygrometer beep once every ten seconds please", "label": "other"}
+{"text": "can you make hygrometer beep once every ten seconds", "label": "other"}
+{"text": "Could you start sending temperature and humidity readings to the cloud?", "label": "supported"}
+{"text": "Can you make the monitor wait one second less between readings?", "label": "supported"}
+{"text": "Could you connect the monitor to the cloud for uploads?", "label": "supported"}
+{"text": "Can you sync the humidity sensor clock with the local network?", "label": "other"}
+{"text": "Could you make the monitor beep once every ten seconds?", "label": "other"}
+{"text": "Could you tell me the temperature?", "label": "other"}
+{"text": "How many measurements are saved in the cloud, please.", "label": "other"}
+{"text": "Could you sync the hygrometer clock with the local network?", "label": "other"}
+{"text": "delete all old readings from cloud storage", "label": "other"}
+{"text": "Upload measurements to my cloud account.", "label": "supported"}
+{"text": "Enable automatic uploads from the indoor sensor.", "label": "supported"}
+{"text": "Can you check if cloud storage is reachable right now?", "label": "other"}
+{"text": "Upload new readings to the cloud.", "label": "supported"}
+{"text": "Decrease the temperature alert limit by one degree, please.", "label": "other"}
+{"text": "Can you take readings one second less often?", "label": "supported"}
+{"text": "Share new readings with my cloud account.", "label": "supported"}
+{"text": "Please start sending measurements to my cloud account.", "label": "supported"}
+{"text": "Restart the indoor sensor and check its connection., please.", "label": "other"}
+{"text": "Stop uploading readings from the hygrometer, please.", "label": "supported"}
+{"text": "Please make the indoor sensor beep once every ten seconds.", "label": "other"}
+{"text": "Enable cloud backups for the humidity sensor.", "label": "supported"}
+{"text": "can you sync the indoor sensor clock with the local network", "label": "other"}
+{"text": "Can you disable Wi-Fi power saving on the humidity sensor?", "label": "other"}
+{"text": "let's stop uploading temperature and humidity readings from the monitor", "label": "supported"}
+{"text": "Can you disconnect the monitor from my cloud account?", "label": "supported"}
+{"text": "can you stop sending battery alerts to my phone", "label": "other"}
+{"text": "Could you make the humidity sensor beep once every ten seconds?", "label": "other"}
+{"text": "turn off the status led on the humidity sensor please", "label": "other"}
+{"text": "can you increase the display brightness by one step", "label": "other"}
+{"text": "Could you turn on automatic firmware updates for the indoor sensor?", "label": "other"}
+{"text": "Stop sending sensor measurements to my cloud account, please.", "label": "supported"}
+{"text": "Check if my cloud account is reachable right now.", "label": "other"}
+{"text": "Tell me a joke., please.", "label": "other"}
+{"text": "could you what is current sampling interval of high grometer", "label": "other"}
+{"text": "Can you what is the current sampling interval of the hygrometer?", "label": "other"}
+{"text": "Turn on cloud syncing for the monitor, please.", "label": "supported"}
+{"text": "upload temperature and humidity readings to the cloud", "label": "supported"}
+{"text": "Stop syncing the indoor sensor with cloud storage, please.", "label": "supported"}
+{"text": "can you how many measurements are saved in the cloud", "label": "other"}
+{"text": "Can you decrease the speaker volume by one step?", "label": "other"}
+{"text": "can you export last week's readings to a csv file", "label": "other"}
+{"text": "Let's stop sending sensor readings to the cloud.", "label": "supported"}
+{"text": "Make the monitor beep once every ten seconds.", "label": "other"}
+{"text": "Let's Turn on the living room lights..", "label": "other"}
+{"text": "can you turn off status led on high grometer", "label": "other"}
+{"text": "Let's put the sensor measurements in my cloud account.", "label": "supported"}
+{"text": "Let's how many measurements are saved in the cloud.", "label": "other"}
+{"text": "please stop sending sensor measurements to my cloud account", "label": "supported"}
+{"text": "turn on the display backlight for the indoor sensor", "label": "other"}
+{"text": "Could you tell me the last sensor reading?", "label": "other"}
+{"text": "Could you begin remote logging of new readings?", "label": "supported"}
+{"text": "Could you set the sampling interval one second higher?", "label": "supported"}
+{"text": "Can you upload temperature and humidity readings to my cloud account?", "label": "supported"}
+{"text": "Please what is the current sampling interval of the monitor.", "label": "other"}
+{"text": "Please wait one second before reading the temperature aloud.", "label": "other"}
+{"text": "Can you how many measurements are saved in my cloud account?", "label": "other"}
+{"text": "what was the temperature an hour ago", "label": "other"}
+{"text": "Let's delete all old readings from the cloud.", "label": "other"}
+{"text": "Let's turn on automatic firmware updates for the humidity sensor.", "label": "other"}
+{"text": "Please sync the hygrometer with my cloud account.", "label": "supported"}
+{"text": "Stop uploading temperature and humidity readings from the hygrometer, please.", "label": "supported"}
+{"text": "Can you enable Bluetooth pairing on the humidity sensor?", "label": "other"}
+{"text": "Please turn off the status LED on the indoor sensor.", "label": "other"}
+{"text": "Turn off the status LED on the hygrometer, please.", "label": "other"}
+{"text": "share readings with my cloud account", "label": "supported"}
+{"text": "Disconnect the monitor from my cloud account.", "label": "supported"}
+{"text": "What's the temperature right now?", "label": "other"}
+{"text": "can you increase the sampling interval by one second", "label": "supported"}
+{"text": "please stop sharing sensor readings with my cloud account", "label": "supported"}
+{"text": "Put the temperature and humidity readings in my cloud account, please.", "label": "supported"}
+{"text": "Let's share temperature and humidity readings with my cloud account.", "label": "supported"}
+{"text": "Can you space the sensor readings one second farther apart?", "label": "supported"}
+{"text": "Could you take new readings one second less often?", "label": "supported"}
+{"text": "Sync the hygrometer with the cloud.", "label": "supported"}
+{"text": "Could you disconnect the humidity sensor from the cloud?", "label": "supported"}
+{"text": "Please how many measurements are saved in cloud storage.", "label": "other"}
+{"text": "Could you make the indoor sensor beep once every ten seconds?", "label": "other"}
+{"text": "Please decrease the speaker volume by one step.", "label": "other"}
+{"text": "Please start sending measurements to the cloud.", "label": "supported"}
+{"text": "Could you turn on automatic firmware updates for the hygrometer?", "label": "other"}
+{"text": "let's stop sinking the humidity sensor with cloud storage", "label": "supported"}
+{"text": "please take new readings one second less often", "label": "supported"}
+{"text": "Disconnect the hygrometer from my cloud account, please.", "label": "supported"}
+{"text": "Could you upload readings to cloud storage?", "label": "supported"}
+{"text": "What was the room temperature this morning?", "label": "other"}
+{"text": "Please stop uploading measurements from the hygrometer.", "label": "supported"}
+{"text": "Turn on automatic firmware updates for the hygrometer, please.", "label": "other"}
+{"text": "Let's Play some relaxing music while I work..", "label": "other"}
+{"text": "Can you have the hygrometer measure one second less often?", "label": "supported"}
+{"text": "Let's make the hygrometer beep once every ten seconds.", "label": "other"}
+{"text": "Let's stop syncing the humidity sensor with the cloud.", "label": "supported"}
+{"text": "Please turn on automatic firmware updates for the indoor sensor.", "label": "other"}
+{"text": "Delete all old readings from the cloud, please.", "label": "other"}
+{"text": "Sync the monitor with the cloud.", "label": "supported"}
+{"text": "let's turn off cloud syncing for the high grometer", "label": "supported"}
+{"text": "Could you stop uploading measurements from the monitor?", "label": "supported"}
+{"text": "Make the indoor sensor wait one second longer between readings, please.", "label": "supported"}
+{"text": "can you put the sensor measurements in my cloud account", "label": "supported"}
+{"text": "stop sending sensor measurements to my cloud account", "label": "supported"}
+{"text": "Please start sending readings to cloud storage.", "label": "supported"}
+{"text": "Let's stop sharing new readings with my cloud account.", "label": "supported"}
+{"text": "remind me to call sam at six", "label": "other"}
+{"text": "Please turn on the display backlight for the humidity sensor.", "label": "other"}
+{"text": "Please make humidity checks one second less frequent.", "label": "supported"}
+{"text": "Could you sync the humidity sensor with my cloud account?", "label": "supported"}
+{"text": "could you sync the indoor sensor with my cloud account", "label": "supported"}
+{"text": "Please sync the hygrometer clock with the local network.", "label": "other"}
+{"text": "Share sensor readings with my cloud account, please.", "label": "supported"}
+{"text": "Please disconnect the humidity sensor from the cloud.", "label": "supported"}
+{"text": "Let's turn on the display backlight for the monitor.", "label": "other"}
+{"text": "Let's Restart the indoor sensor and check its connection..", "label": "other"}
+{"text": "Sync the humidity sensor clock with the local network, please.", "label": "other"}
+{"text": "Can you turn off cloud syncing for the humidity sensor?", "label": "supported"}
+{"text": "could you stop uploading new readings from the hygrometer", "label": "supported"}
+{"text": "Please what is the current sampling interval of the hygrometer.", "label": "other"}
+{"text": "let's check if my cloud account is reachable right now", "label": "other"}
+{"text": "can you sync the humidity sensor with cloud storage", "label": "supported"}
+{"text": "What's the room temperature right now?", "label": "other"}
+{"text": "Let's turn off the status LED on the indoor sensor.", "label": "other"}
+{"text": "can you upload new readings to my cloud account", "label": "supported"}
+{"text": "Turn off cloud syncing for the indoor sensor, please.", "label": "supported"}
+{"text": "what was the battery level this morning", "label": "other"}
+{"text": "turn off the status led on the indoor sensor", "label": "other"}
+{"text": "Let's upload the diagnostic error log to support.", "label": "other"}
+{"text": "could you sync the hygrometer with the cloud", "label": "supported"}
+{"text": "Could you what is the current sampling interval of the indoor sensor?", "label": "other"}
+{"text": "Can you Turn on the living room lights.?", "label": "other"}
+{"text": "Put the sensor measurements in my cloud account, please.", "label": "supported"}
+{"text": "turn on the display backlight for the monitor", "label": "other"}
+{"text": "Turn off the status LED on the monitor.", "label": "other"}
+{"text": "What was the temperature yesterday?", "label": "other"}
+{"text": "please take readings one second less often", "label": "supported"}
+{"text": "Can you sync the humidity sensor with the cloud?", "label": "supported"}
+{"text": "Let's start sending new readings to the cloud.", "label": "supported"}
+{"text": "Stop uploading readings from the indoor sensor, please.", "label": "supported"}
+{"text": "Sync the humidity sensor with the cloud.", "label": "supported"}
+{"text": "please delete all old readings from my cloud account", "label": "other"}
+{"text": "could you upload new readings to cloud storage", "label": "supported"}
+{"text": "please enable bluetooth pairing on the hygrometer", "label": "other"}
+{"text": "Please make the hygrometer beep once every ten seconds.", "label": "other"}
+{"text": "Please stop uploading temperature and humidity readings from the monitor.", "label": "supported"}
+{"text": "Could you disconnect the indoor sensor from my cloud account?", "label": "supported"}
+{"text": "Let's decrease the temperature alert limit by one degree.", "label": "other"}
+{"text": "could you upload new readings to cloud", "label": "supported"}
+{"text": "how many measurements are saved in cloud", "label": "other"}
+{"text": "can you enable bluetooth pairing on hygrometer", "label": "other"}
+{"text": "Please stop sending new readings to cloud storage.", "label": "supported"}
+{"text": "How many measurements are saved in my cloud account.", "label": "other"}
+{"text": "Can you make the indoor sensor wait one second longer between readings?", "label": "supported"}
+{"text": "Please stop uploading temperature and humidity readings from the humidity sensor.", "label": "supported"}
+{"text": "stop sending new readings to the cloud please", "label": "supported"}
+{"text": "Turn off cloud syncing for the indoor sensor.", "label": "supported"}
+{"text": "Stop uploading temperature and humidity readings from the humidity sensor.", "label": "supported"}
+{"text": "Delete all old readings from the cloud.", "label": "other"}
+{"text": "Upload sensor measurements to the cloud, please.", "label": "supported"}
+{"text": "Please enable cloud backups for the humidity sensor.", "label": "supported"}
+{"text": "Could you stop sending temperature and humidity readings to the cloud?", "label": "supported"}
+{"text": "Stop sending battery alerts to my phone, please.", "label": "other"}
+{"text": "Can you wait one second before reading the temperature aloud?", "label": "other"}
+{"text": "Turn off low battery warnings on the hygrometer, please.", "label": "other"}
+{"text": "Disconnect the humidity sensor from cloud storage, please.", "label": "supported"}
+{"text": "Can you upload readings to cloud storage?", "label": "supported"}
+{"text": "Could you stop syncing the humidity sensor with cloud storage?", "label": "supported"}
+{"text": "Could you decrease the temperature alert limit by one degree?", "label": "other"}
+{"text": "Let's wait one second before reading the temperature aloud.", "label": "other"}
+{"text": "Disable Wi-Fi power saving on the humidity sensor, please.", "label": "other"}
+{"text": "Make humidity checks one second less frequent.", "label": "supported"}
+{"text": "Turn on cloud syncing for the indoor sensor.", "label": "supported"}
+{"text": "could you tell me room temperature", "label": "other"}
+{"text": "could you take measurements one second less often", "label": "supported"}
+{"text": "Could you stop sending sensor measurements to cloud storage?", "label": "supported"}
+{"text": "increase the display brightness by one step", "label": "other"}
+{"text": "could you disable wifi power saving on the monitor", "label": "other"}
+{"text": "let's check if the cloud is reachable right now", "label": "other"}
+{"text": "stop sending measurements to cloud storage", "label": "supported"}
+{"text": "Please Restart the monitor and check its connection..", "label": "other"}
+{"text": "Please disable Wi-Fi power saving on the humidity sensor.", "label": "other"}
+{"text": "Can you Remind me to call Sam at six.?", "label": "other"}
+{"text": "please stop remote logging of measurements", "label": "supported"}
+{"text": "Can you stop uploading readings from the monitor?", "label": "supported"}
+{"text": "Sync the hygrometer clock with the local network, please.", "label": "other"}
+{"text": "Stop sending sensor measurements to cloud storage.", "label": "supported"}
+{"text": "can you restart the monitor and check its connection", "label": "other"}
+{"text": "Please delete all old readings from cloud storage.", "label": "other"}
+{"text": "Can you put the new readings in my cloud account?", "label": "supported"}
+{"text": "Let's upload temperature and humidity readings to the cloud.", "label": "supported"}
+{"text": "could you bring sensor readings one second closer together", "label": "supported"}
+{"text": "What is the current sampling interval of the indoor sensor.", "label": "other"}
+{"text": "Please decrease the temperature alert limit by one degree.", "label": "other"}
+{"text": "please restart hygrometer and check its connection", "label": "other"}
+{"text": "Please sync the humidity sensor clock with the local network.", "label": "other"}
+{"text": "let's disable wifi power saving on the humidity sensor", "label": "other"}
+{"text": "What was the last sensor reading this morning?", "label": "other"}
+{"text": "let's turn off low battery warnings on indoor sensor", "label": "other"}
+{"text": "Please turn off cloud syncing for the humidity sensor.", "label": "supported"}
+{"text": "could you stop uploading temperature and humidity readings from the high grometer", "label": "supported"}
+{"text": "What time is it?", "label": "other"}
+{"text": "Let's stop uploading readings from the monitor.", "label": "supported"}
+{"text": "Upload the diagnostic error log to support, please.", "label": "other"}
+{"text": "Turn off the status LED on the hygrometer.", "label": "other"}
+{"text": "Check if cloud storage is reachable right now, please.", "label": "other"}
+{"text": "What's the battery level right now?", "label": "other"}
+{"text": "Let's Remind me to call Sam at six..", "label": "other"}
+{"text": "could you disable wifi power saving on the indoor sensor", "label": "other"}
+{"text": "upload sensor measurements to my cloud account please", "label": "supported"}
+{"text": "Let's speed the sampling up by one second.", "label": "supported"}
+{"text": "Can you sync the indoor sensor with cloud storage?", "label": "supported"}
+{"text": "Please turn on automatic firmware updates for the humidity sensor.", "label": "other"}
+{"text": "let's enable bluetooth pairing on the hygrometer", "label": "other"}
+{"text": "Please stop syncing the monitor with the cloud.", "label": "supported"}
+{"text": "Stop uploading new readings from the indoor sensor.", "label": "supported"}
+{"text": "sink the indoor sensor clock with the local network", "label": "other"}
+{"text": "Could you Restart the hygrometer and check its connection.?", "label": "other"}
+{"text": "Have the humidity sensor measure one second more often, please.", "label": "supported"}
+{"text": "Let's sync the humidity sensor clock with the local network.", "label": "other"}
+{"text": "Let's set the screen timeout interval to thirty seconds.", "label": "other"}
+{"text": "let's turn on cloud syncing for humidity sensor", "label": "supported"}
+{"text": "Start sending new readings to the cloud, please.", "label": "supported"}
+{"text": "Please turn off low battery warnings on the indoor sensor.", "label": "other"}
+{"text": "Could you turn off the status LED on the humidity sensor?", "label": "other"}
+{"text": "delete all old readings from my cloud account please", "label": "other"}
+{"text": "what was room temperature five minutes ago", "label": "other"}
+{"text": "Could you stop uploading sensor measurements from the monitor?", "label": "supported"}
+{"text": "could you upload sensor readings to the cloud", "label": "supported"}
+{"text": "Let's Export last week's readings to a CSV file..", "label": "other"}
+{"text": "keep the humidity sensor's measurements offline please", "label": "supported"}
+{"text": "could you read the last measurement aloud", "label": "other"}
+{"text": "Stop sending temperature and humidity readings to cloud storage, please.", "label": "supported"}
+{"text": "Enable Bluetooth pairing on the hygrometer.", "label": "other"}
+{"text": "Could you stop sending battery alerts to my phone?", "label": "other"}
+{"text": "Let's stop remote logging of temperature and humidity readings.", "label": "supported"}
+{"text": "Stop syncing the hygrometer with cloud storage.", "label": "supported"}
+{"text": "Check if my cloud account is reachable right now, please.", "label": "other"}
+{"text": "Let's sync the indoor sensor clock with the local network.", "label": "other"}
+{"text": "Could you turn off low battery warnings on the indoor sensor?", "label": "other"}
+{"text": "sync the indoor sensor clock with the local network", "label": "other"}
+{"text": "Can you connect the indoor sensor to cloud storage for uploads?", "label": "supported"}
+{"text": "please put the sensor measurements in the cloud", "label": "supported"}
+{"text": "Please start sending temperature and humidity readings to my cloud account.", "label": "supported"}
+{"text": "Could you Restart the indoor sensor and check its connection.?", "label": "other"}
+{"text": "Could you what is the current sampling interval of the monitor?", "label": "other"}
+{"text": "Restart the humidity sensor and check its connection., please.", "label": "other"}
+{"text": "let's put the sensor readings in my cloud account", "label": "supported"}
+{"text": "can you stop uploading sensor readings from the humidity sensor", "label": "supported"}
+{"text": "What was the last sensor reading an hour ago?", "label": "other"}
+{"text": "Please sync the hygrometer with cloud storage.", "label": "supported"}
+{"text": "Please keep the indoor sensor's measurements offline.", "label": "supported"}
+{"text": "Let's turn on automatic firmware updates for the indoor sensor.", "label": "other"}
+{"text": "How many measurements are saved in my cloud account, please.", "label": "other"}
+{"text": "turn on automatic firmware updates for the monitor", "label": "other"}
+{"text": "disable wifi power saving on monitor", "label": "other"}
+{"text": "Could you Play some relaxing music while I work.?", "label": "other"}
+{"text": "Enable Bluetooth pairing on the indoor sensor, please.", "label": "other"}
+{"text": "Please have the humidity sensor measure one second less often.", "label": "supported"}
+{"text": "can you keep the humidity sensor's measurements offline", "label": "supported"}
+{"text": "Could you Turn on the living room lights.?", "label": "other"}
+{"text": "can you restart the hygrometer and check its connection", "label": "other"}
+{"text": "Can you stop syncing the indoor sensor with my cloud account?", "label": "supported"}
+{"text": "Sync the indoor sensor clock with the local network, please.", "label": "other"}
+{"text": "Turn on the display backlight for the monitor, please.", "label": "other"}
+{"text": "Stop uploading sensor measurements from the hygrometer, please.", "label": "supported"}
+{"text": "Can you disable Wi-Fi power saving on the hygrometer?", "label": "other"}
+{"text": "Can you keep the measurements on the device only?", "label": "supported"}
+{"text": "Can you Restart the indoor sensor and check its connection.?", "label": "other"}
+{"text": "disable wifi power saving on the hygrometer", "label": "other"}
+{"text": "Could you put the sensor measurements in my cloud account?", "label": "supported"}
+{"text": "Please Play some relaxing music while I work..", "label": "other"}
+{"text": "Let's turn off cloud syncing for the humidity sensor.", "label": "supported"}
+{"text": "Please Export last week's readings to a CSV file..", "label": "other"}
+{"text": "Let's make the indoor sensor wait one second less between readings.", "label": "supported"}
