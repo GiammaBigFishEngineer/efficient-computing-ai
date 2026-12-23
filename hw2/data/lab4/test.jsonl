@@ -1,0 +1,200 @@
+{"text": "Take readings one second less often, please.", "label": "increase_interval"}
+{"text": "Let's make the indoor sensor sample at a slower pace.", "label": "increase_interval"}
+{"text": "Decrease the wait between samples by one second, please.", "label": "decrease_interval"}
+{"text": "Can you keep the new readings on the device only?", "label": "disable_cloud"}
+{"text": "Stop uploading sensor measurements from the indoor sensor.", "label": "disable_cloud"}
+{"text": "Please enable automatic uploads from the monitor.", "label": "enable_cloud"}
+{"text": "Turn off automatic backups of new readings.", "label": "disable_cloud"}
+{"text": "What was the last sensor reading an hour ago?", "label": "unknown"}
+{"text": "Tell me the battery level from yesterday.", "label": "unknown"}
+{"text": "Keep all new sensor data on this device.", "label": "disable_cloud"}
+{"text": "Could you make the hygrometer wait one second less between readings?", "label": "decrease_interval"}
+{"text": "Increase the wait between samples by one second.", "label": "increase_interval"}
+{"text": "Wait a second longer before the next measurement.", "label": "increase_interval"}
+{"text": "Can you send the monitor's next readings to cloud storage?", "label": "enable_cloud"}
+{"text": "Let's publish temperature and humidity readings to cloud storage.", "label": "enable_cloud"}
+{"text": "Can you connect the humidity sensor to my cloud account for uploads?", "label": "enable_cloud"}
+{"text": "Let's increase the sampling interval by one second.", "label": "increase_interval"}
+{"text": "Let's have the hygrometer measure one second more often.", "label": "decrease_interval"}
+{"text": "What's the battery level right now?", "label": "unknown"}
+{"text": "Could you take sensor measurements one second less often?", "label": "increase_interval"}
+{"text": "Increase the time between humidity readings by a second, please.", "label": "increase_interval"}
+{"text": "Have the hygrometer measure one second less often.", "label": "increase_interval"}
+{"text": "Begin syncing the hygrometer's measurements with cloud storage, please.", "label": "enable_cloud"}
+{"text": "Can you send the hygrometer's next readings to cloud storage?", "label": "enable_cloud"}
+{"text": "Increase the sampling interval by one second.", "label": "increase_interval"}
+{"text": "Make the display brighter.", "label": "unknown"}
+{"text": "Can you make the humidity sensor sample at a slower pace?", "label": "increase_interval"}
+{"text": "Stop publishing temperature and humidity readings online, please.", "label": "disable_cloud"}
+{"text": "Please set a timer for ten minutes.", "label": "unknown"}
+{"text": "Could you tell me a joke?", "label": "unknown"}
+{"text": "Could you turn off cloud syncing for the hygrometer?", "label": "disable_cloud"}
+{"text": "What's the sampling interval right now?", "label": "unknown"}
+{"text": "Back up each new reading from the indoor sensor to my cloud account, please.", "label": "enable_cloud"}
+{"text": "Show me the humidity level.", "label": "unknown"}
+{"text": "Could you restart the hygrometer?", "label": "unknown"}
+{"text": "Stop uploading new readings from the monitor, please.", "label": "disable_cloud"}
+{"text": "Let's stop saving the sensor measurements to my cloud account.", "label": "disable_cloud"}
+{"text": "Take sensor readings one second less often.", "label": "increase_interval"}
+{"text": "Could you take measurements one second more often?", "label": "decrease_interval"}
+{"text": "Can you take readings one second more often?", "label": "decrease_interval"}
+{"text": "Can you make the hygrometer wait one second longer between readings?", "label": "increase_interval"}
+{"text": "Please set cloud sync to on for the indoor sensor.", "label": "enable_cloud"}
+{"text": "Can you speed the sampling up by one second?", "label": "decrease_interval"}
+{"text": "Could you turn cloud sharing off for the indoor sensor?", "label": "disable_cloud"}
+{"text": "Let's turn on the living room lights.", "label": "unknown"}
+{"text": "Let's start sending sensor measurements to my cloud account.", "label": "enable_cloud"}
+{"text": "Tell me the humidity level from an hour ago.", "label": "unknown"}
+{"text": "Can you stop saving the measurements to the cloud?", "label": "disable_cloud"}
+{"text": "Put the temperature and humidity readings in the cloud, please.", "label": "enable_cloud"}
+{"text": "Give me a weather forecast.", "label": "unknown"}
+{"text": "Stop saving the readings to cloud storage, please.", "label": "disable_cloud"}
+{"text": "Can you stop syncing the indoor sensor with the cloud?", "label": "disable_cloud"}
+{"text": "Make the pause before the next sample one second longer.", "label": "increase_interval"}
+{"text": "Let's decrease the wait between samples by one second.", "label": "decrease_interval"}
+{"text": "Please stop saving the measurements to the cloud.", "label": "disable_cloud"}
+{"text": "Publish temperature and humidity readings to the cloud.", "label": "enable_cloud"}
+{"text": "Could you stop uploading measurements from the indoor sensor?", "label": "disable_cloud"}
+{"text": "Please show me the current time.", "label": "unknown"}
+{"text": "Can you pause cloud uploads for now?", "label": "disable_cloud"}
+{"text": "Back up each new reading from the monitor to cloud storage.", "label": "enable_cloud"}
+{"text": "Begin remote logging of sensor measurements, please.", "label": "enable_cloud"}
+{"text": "Please wait one extra second before taking each reading.", "label": "increase_interval"}
+{"text": "Can you send the indoor sensor's next readings to my cloud account?", "label": "enable_cloud"}
+{"text": "Have the indoor sensor measure one second less often.", "label": "increase_interval"}
+{"text": "Take sensor readings one second more often.", "label": "decrease_interval"}
+{"text": "Could you stop remote logging of measurements?", "label": "disable_cloud"}
+{"text": "Read the latest measurement aloud, please.", "label": "unknown"}
+{"text": "Disable online storage for the indoor sensor.", "label": "disable_cloud"}
+{"text": "Sync the humidity sensor with cloud storage, please.", "label": "enable_cloud"}
+{"text": "Begin remote logging of sensor readings.", "label": "enable_cloud"}
+{"text": "Please lower the interval between temperature checks by one second.", "label": "decrease_interval"}
+{"text": "Lengthen the pause between temperature readings by one second, please.", "label": "increase_interval"}
+{"text": "Can you reduce how often the hygrometer takes a measurement by one step?", "label": "increase_interval"}
+{"text": "Could you show me the current time?", "label": "unknown"}
+{"text": "Can you increase the sampling interval by one second?", "label": "increase_interval"}
+{"text": "Could you enable automatic uploads from the humidity sensor?", "label": "enable_cloud"}
+{"text": "Could you make the humidity sensor sample at a faster pace?", "label": "decrease_interval"}
+{"text": "Could you publish temperature and humidity readings to the cloud?", "label": "enable_cloud"}
+{"text": "Switch the cloud connection on for the indoor sensor, please.", "label": "enable_cloud"}
+{"text": "Send a notification when the battery is low.", "label": "unknown"}
+{"text": "Let's set the sampling interval one second lower.", "label": "decrease_interval"}
+{"text": "Make sure the monitor no longer uploads readings.", "label": "disable_cloud"}
+{"text": "Please make the indoor sensor sample at a faster pace.", "label": "decrease_interval"}
+{"text": "Let's tell me a joke.", "label": "unknown"}
+{"text": "Show me the temperature.", "label": "unknown"}
+{"text": "Take new readings one second more often.", "label": "decrease_interval"}
+{"text": "Could you resume sharing measurements online?", "label": "enable_cloud"}
+{"text": "Let's disconnect the humidity sensor from cloud storage.", "label": "disable_cloud"}
+{"text": "Reduce how often the hygrometer takes a measurement by one step, please.", "label": "increase_interval"}
+{"text": "Play some music.", "label": "unknown"}
+{"text": "Tell me what the sensor measured earlier today, please.", "label": "unknown"}
+{"text": "Could you remove one second from the gap between measurements?", "label": "decrease_interval"}
+{"text": "Tell me the humidity level from five minutes ago.", "label": "unknown"}
+{"text": "Take one second off the wait before each measurement.", "label": "decrease_interval"}
+{"text": "Stop publishing sensor readings online.", "label": "disable_cloud"}
+{"text": "Take sensor measurements one second less often.", "label": "increase_interval"}
+{"text": "What was the room temperature yesterday?", "label": "unknown"}
+{"text": "Can you make the hygrometer wait one second less between readings?", "label": "decrease_interval"}
+{"text": "Please prevent the hygrometer from sending data to the cloud.", "label": "disable_cloud"}
+{"text": "Make readings come one second more frequently.", "label": "decrease_interval"}
+{"text": "Have the indoor sensor measure one second more often, please.", "label": "decrease_interval"}
+{"text": "Take sensor readings one second less often, please.", "label": "increase_interval"}
+{"text": "Make the hygrometer wait one second longer between readings, please.", "label": "increase_interval"}
+{"text": "Please have the humidity sensor measure one second less often.", "label": "increase_interval"}
+{"text": "Set a shorter gap between sensor measurements.", "label": "decrease_interval"}
+{"text": "Make the monitor sample at a faster pace.", "label": "decrease_interval"}
+{"text": "Could you take one second off the wait before each measurement?", "label": "decrease_interval"}
+{"text": "Please let the humidity sensor wait one second more before measuring again.", "label": "increase_interval"}
+{"text": "Let's shorten the interval between checks by one second.", "label": "decrease_interval"}
+{"text": "Can you increase how often the monitor takes readings by one step?", "label": "decrease_interval"}
+{"text": "Can you stop remote logging of sensor measurements?", "label": "disable_cloud"}
+{"text": "Shorten the pause between temperature readings by one second.", "label": "decrease_interval"}
+{"text": "Stop uploading temperature and humidity readings from the monitor.", "label": "disable_cloud"}
+{"text": "Could you put new readings in cloud storage?", "label": "enable_cloud"}
+{"text": "Please draw a chart of the readings.", "label": "unknown"}
+{"text": "How much battery is left in the humidity sensor?", "label": "unknown"}
+{"text": "Let's increase how often the indoor sensor takes readings by one step.", "label": "decrease_interval"}
+{"text": "Please raise the interval between temperature checks by one second.", "label": "increase_interval"}
+{"text": "Please make the monitor sample at a faster pace.", "label": "decrease_interval"}
+{"text": "Sync the monitor with the cloud.", "label": "enable_cloud"}
+{"text": "Please send the hygrometer's next readings to cloud storage.", "label": "enable_cloud"}
+{"text": "Please pause remote monitoring uploads.", "label": "disable_cloud"}
+{"text": "Upload readings to the cloud.", "label": "enable_cloud"}
+{"text": "Remind me to call Sam at six.", "label": "unknown"}
+{"text": "Stop sharing temperature and humidity readings with my cloud account.", "label": "disable_cloud"}
+{"text": "Can you switch the temperature display to Fahrenheit?", "label": "unknown"}
+{"text": "Can you give me a weather forecast?", "label": "unknown"}
+{"text": "Can you disable automatic uploads from the indoor sensor?", "label": "disable_cloud"}
+{"text": "Please disable online storage for the hygrometer.", "label": "disable_cloud"}
+{"text": "Let's take sensor measurements one second less often.", "label": "increase_interval"}
+{"text": "Start backing up new readings online.", "label": "enable_cloud"}
+{"text": "Let's reduce how often the indoor sensor takes a measurement by one step.", "label": "increase_interval"}
+{"text": "Please move the next sample one second sooner.", "label": "decrease_interval"}
+{"text": "Can you restart the monitor?", "label": "unknown"}
+{"text": "What was the last sensor reading five minutes ago?", "label": "unknown"}
+{"text": "Could you take sensor readings one second more often?", "label": "decrease_interval"}
+{"text": "Can you upload new readings to cloud storage?", "label": "enable_cloud"}
+{"text": "Can you shorten the interval between checks by one second?", "label": "decrease_interval"}
+{"text": "Can you set a timer for ten minutes?", "label": "unknown"}
+{"text": "Tell me the room temperature from this morning.", "label": "unknown"}
+{"text": "Let's play some music.", "label": "unknown"}
+{"text": "Could you restart the device and check its connection?", "label": "unknown"}
+{"text": "Could you take the next reading after one additional second?", "label": "increase_interval"}
+{"text": "Could you make the hygrometer wait one second longer between readings?", "label": "increase_interval"}
+{"text": "Let's stop remote logging for the humidity sensor.", "label": "disable_cloud"}
+{"text": "Can you make humidity checks one second less frequent?", "label": "increase_interval"}
+{"text": "Could you disable automatic uploads from the humidity sensor?", "label": "disable_cloud"}
+{"text": "Space the sensor readings one second farther apart, please.", "label": "increase_interval"}
+{"text": "Could you make the indoor sensor wait one second less between readings?", "label": "decrease_interval"}
+{"text": "Please switch the cloud connection on for the monitor.", "label": "enable_cloud"}
+{"text": "Can you stop remote logging of new readings?", "label": "disable_cloud"}
+{"text": "Can you begin syncing the humidity sensor's measurements with cloud storage?", "label": "enable_cloud"}
+{"text": "Let's make humidity checks one second less frequent.", "label": "increase_interval"}
+{"text": "Can you let the indoor sensor wait one second more before measuring again?", "label": "increase_interval"}
+{"text": "Can you move the next sample one second sooner?", "label": "decrease_interval"}
+{"text": "Let's lower the interval between temperature checks by one second.", "label": "decrease_interval"}
+{"text": "Stop uploading sensor measurements from the humidity sensor, please.", "label": "disable_cloud"}
+{"text": "Can you start a cloud backup of sensor readings?", "label": "enable_cloud"}
+{"text": "Publish measurements to the cloud.", "label": "enable_cloud"}
+{"text": "Can you put sensor readings in the cloud?", "label": "enable_cloud"}
+{"text": "Can you export last week's data?", "label": "unknown"}
+{"text": "Could you stop uploading temperature and humidity readings from the indoor sensor?", "label": "disable_cloud"}
+{"text": "Can you resume sharing measurements online?", "label": "enable_cloud"}
+{"text": "Could you lower the interval between temperature checks by one second?", "label": "decrease_interval"}
+{"text": "Please connect the indoor sensor to cloud storage for uploads.", "label": "enable_cloud"}
+{"text": "Keep the latest measurements stored locally, please.", "label": "disable_cloud"}
+{"text": "Turn cloud sharing off for the humidity sensor.", "label": "disable_cloud"}
+{"text": "Let the monitor wait one second more before measuring again.", "label": "increase_interval"}
+{"text": "Read the latest measurement aloud.", "label": "unknown"}
+{"text": "Leave one second less between each pair of readings.", "label": "decrease_interval"}
+{"text": "Can you connect the humidity sensor to Wi-Fi?", "label": "unknown"}
+{"text": "Please start sending temperature and humidity readings to my cloud account.", "label": "enable_cloud"}
+{"text": "Let's make the humidity sensor wait one second longer between readings.", "label": "increase_interval"}
+{"text": "Please wait a second less before the next measurement.", "label": "decrease_interval"}
+{"text": "Set the next reading one second later than usual.", "label": "increase_interval"}
+{"text": "Please tell me what the sensor measured earlier today.", "label": "unknown"}
+{"text": "Let's start remote logging of sensor measurements.", "label": "enable_cloud"}
+{"text": "Can you restart the hygrometer?", "label": "unknown"}
+{"text": "Reduce the delay between sensor readings by a second, please.", "label": "decrease_interval"}
+{"text": "Can you make sure the monitor no longer uploads readings?", "label": "disable_cloud"}
+{"text": "Start sending new readings to my cloud account, please.", "label": "enable_cloud"}
+{"text": "Leave one second less between each pair of readings, please.", "label": "decrease_interval"}
+{"text": "Let's turn off automatic backups of temperature and humidity readings.", "label": "disable_cloud"}
+{"text": "Could you leave one extra second between measurements?", "label": "increase_interval"}
+{"text": "Could you slow the sampling down by one second?", "label": "increase_interval"}
+{"text": "Start remote logging of readings.", "label": "enable_cloud"}
+{"text": "Please send readings online again.", "label": "enable_cloud"}
+{"text": "Can you stop uploading sensor readings from the humidity sensor?", "label": "disable_cloud"}
+{"text": "Let's set cloud sync to on for the monitor.", "label": "enable_cloud"}
+{"text": "Take temperature and humidity readings one second less often.", "label": "increase_interval"}
+{"text": "Please keep the sensor readings on the device only.", "label": "disable_cloud"}
+{"text": "Let's pause remote monitoring uploads.", "label": "disable_cloud"}
+{"text": "Could you tell me the sampling interval?", "label": "unknown"}
+{"text": "Let's decrease the sampling interval by one second.", "label": "decrease_interval"}
+{"text": "Please remove one second from the gap between measurements.", "label": "decrease_interval"}
+{"text": "Please reduce how often the indoor sensor takes a measurement by one step.", "label": "increase_interval"}
+{"text": "Increase how often the humidity sensor takes readings by one step.", "label": "decrease_interval"}
+{"text": "Could you stop remote logging of sensor readings?", "label": "disable_cloud"}
+{"text": "Can you set cloud sync to on for the humidity sensor?", "label": "enable_cloud"}
+{"text": "Let's set an alarm for seven o'clock.", "label": "unknown"}

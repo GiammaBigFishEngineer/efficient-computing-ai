@@ -88,23 +88,25 @@ cp results/intent_classifier.onnx results/intent_classifier_opt.onnx      # sost
 python tools/make_placeholder_gatekeeper.py                                # results/gatekeeper_opt.onnx finto
 ```
 
-## Prove di quantizzazione già fatte (dal piano)
+## Es. 3: risultati ufficiali (Deepnote, 23/12)
 
-Sono state fatte su copie con pesi casuali, su un PC x86. Le dimensioni sono indicative; delle latenze contano solo i rapporti, da confermare sul Pi.
+Il modello del lab 4 è quello giusto: l'FP32 fa 98,50% sul `test.jsonl` del lab, lo stesso numero del notebook 5.1 del docente. Accuratezza su `test_e2e.jsonl` (`HW2-Intent-Quantization.ipynb`, eseguito su Deepnote):
 
-- **Gatekeeper:** gli embedding (`Gather`) sono oltre il 99% del peso.
-  - L'8 bit del lab non li tocca, quindi il file resta a 36,4 MiB.
-  - Il 4 bit lo porta a 5,0 MiB, ma nella prova era più lento.
-- **Classificatore:**
+| Variante | MB | Acc. | Δ (pp) |
+|---|---|---|---|
+| FP32 | 57,57 | 70,0 | — |
+| Uniforme 4 bit | 8,94 | 69,0 | −1,0 |
+| Dinamico 8 bit | 43,76 | 50,0 | −20,0 |
+| Dinamico 8 bit, `reduce_range` | 43,76 | 70,5 | +0,5 |
+| Statico 8 bit | 43,81 | 65,0 | −5,0 |
+| mixA (`Gather` 4 bit + INT8) | 10,29 | 50,0 | −20,0 |
+| mixA, `reduce_range` | 10,29 | 67,0 | −3,0 |
+| **mixB (`Gather`+`MatMul` 4 bit + `Gemm` INT8) = `intent_classifier_opt`** | **8,65** | **70,0** | **0** |
 
-  | Variante | MiB | ms |
-  |---|---|---|
-  | FP32 | 54,8 | 2,45 |
-  | 8 bit dinamico | 41,6 | 1,21 |
-  | `mixA`: `Gather` 4 bit + `MatMul`/`Gemm` 8 bit | 9,7 | 1,20 |
-  | `mixB`: `Gather` e `MatMul` 4 bit + `Gemm` 8 bit | 8,0 | 2,47 |
-
-  L'hint della consegna porta a `mixA`, ma il criterio "prima la dimensione" favorisce `mixB`. Vanno misurati entrambi sul Pi: c'è anche la domanda aperta al docente.
+- **Scelta:** mixB è il più piccolo e non perde accuratezza. La latenza la misura Davide sul Pi (`--repeat 100`), su tutti gli `intent_classifier*.onnx`, comprese le varianti `dyn8rr` e `mixArr`.
+- **Il crollo al 50% dipende dalla CPU di Deepnote.** È x86, e lì i prodotti INT8 dinamici (u8s8) vanno in saturazione. Sul Mac (ARM) le stesse varianti restano al 70%, e `reduce_range=True` lo risolve anche su Deepnote. Il Pi è ARM.
+- **Il classificatore da solo fa il 70% su `test_e2e`:** frasi nuove, rumore ASR e metà `unknown`. È il motivo per cui serve il gatekeeper (es. 4, Filippo).
+- **Bug trovato:** con `op_types=("Gemm",)` `quantize_dynamic` trasforma `Gemm` in `MatMul`+`Add` e poi non lo quantizza. Il secondo passaggio deve elencare anche `MatMul`.
 
 ## Checklist di consegna
 

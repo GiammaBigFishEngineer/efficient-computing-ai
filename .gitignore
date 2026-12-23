@@ -14,7 +14,7 @@ __pycache__/
 # GitHub Release, not committed. tokenizer.json and labels.json in hw2/results/ ARE committed.
 *.onnx
 *.onnx.data
-hw2/results/_tmp_*
+hw2/results/_*
 
 # ORT profiling traces written by profile_onnx_runtime.py
 intent_inference_*.json
