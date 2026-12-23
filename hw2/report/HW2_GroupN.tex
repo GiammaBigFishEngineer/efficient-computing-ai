@@ -157,8 +157,8 @@ Uniform Static 8-bit &  &  &  &  &  \\
 \noindent
 
 \textit{Describe and justify your quantization pipeline design by identifying the size-bottleneck layers, the latency-bottleneck layers, and the bitwidth assigned to each:}
-% DRAFT (Gianmaria). Sizes, shares and accuracies from a local run on the real lab 4 model (deterministic):
-% check them against the Deepnote run. Every [..] comes from measurements/pi_results.csv and the RPi per-node log.
+% DRAFT (Gianmaria). Sizes, shares and accuracies from the Deepnote run of HW2-Intent-Quantization.ipynb (23/12).
+% Every [..] comes from measurements/pi_results.csv and the RPi per-node log.
 
 \noindent\textbf{Size bottleneck.} Grouping the initializers of \texttt{intent\_classifier.onnx} by the
 operator that consumes them, the \texttt{Gather} nodes (word, position and token-type embedding
@@ -181,14 +181,18 @@ kernels support it;
 (2)~\texttt{Gemm} $\rightarrow$ dynamic INT8 with per-channel weights, because \texttt{MatMulNBits} does not
 cover \texttt{Gemm} (\texttt{quantize\_dynamic} rewrites it as \texttt{MatMul}+\texttt{Add}, so the pass must
 list \texttt{MatMul} as well). The resulting model is 8.65\,MB ($-85.0\,\%$ vs.\ FP32 and the smallest of
-Table~\ref{tab:clf_quant}), with +0.50\,pp accuracy on \texttt{gatekeeper\_test\_e2e.jsonl} (96.50\,\% vs.\
-98.50\,\% on the lab~4 test set) and [..]\,ms median latency on the RPi~4.
+Table~\ref{tab:clf_quant}), with no accuracy change on \texttt{gatekeeper\_test\_e2e.jsonl} (70.00\,\%) and
+[..]\,ms median latency on the RPi~4.
 
 \noindent\textbf{Alternatives.} Keeping \texttt{MatMul}/\texttt{Gemm} in dynamic INT8 with 4-bit \texttt{Gather}
-is 10.29\,MB and [..]\,ms on the RPi~4, but loses 4.50\,pp on \texttt{gatekeeper\_test\_e2e.jsonl}; smaller
-\texttt{Gather} blocks (16--64) add 0.3--2.4\,MB without a consistent accuracy gain. Static INT8 has no size
-advantage over dynamic INT8 (43.81\,MB) and loses 5.00\,pp: its per-tensor activation ranges are fixed by
-MinMax calibration on the lab~4 training set, and outliers in the Transformer activations make them too
+is 10.29\,MB and [..]\,ms on the RPi~4. Its accuracy, like that of uniform dynamic 8-bit, depends on the
+CPU running the evaluation: on the x86 Deepnote machine both drop to 50.00\,\% ($-20$\,pp), because the
+u8s8 integer kernels saturate the intermediate sums; with \texttt{reduce\_range=True} (7-bit weights, as
+suggested in the lab) uniform dynamic 8-bit recovers to 70.50\,\% and the mixed variant to 67.00\,\%
+($-3.00$\,pp). The 4-bit \texttt{MatMulNBits} path of our pipeline is not affected. Smaller \texttt{Gather}
+blocks (16--64) add 0.3--2.4\,MB without a consistent accuracy gain. Static INT8 has no size advantage
+over dynamic INT8 (43.81\,MB) and loses 5.00\,pp: its per-tensor activation ranges are fixed by MinMax
+calibration on the lab~4 training set, and outliers in the Transformer activations make them too
 wide for the typical values.
 
 % ==============================================================================
